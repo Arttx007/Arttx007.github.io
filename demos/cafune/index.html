@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cafuné — seu café vira prêmio</title>
+<meta name="description" content="Clube de fidelidade do Cafuné: cada pedido vira grãos, e os grãos viram prêmios.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='10' ry='14' transform='rotate(35 16 16)' fill='%232ecf86'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/main-BcrV5D0N.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-Bys_kz1E.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="navbar__left"></div>
+  <div class="navbar__center">
+    <button class="toggle" data-menu-toggle aria-label="Abrir menu"><span class="toggle__lines"></span>MENU</button>
+    <a class="logo" href="#top" data-scrollto="0" aria-label="Cafuné"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(35 16 16)" fill="currentColor"/><path d="M24 7C14 11 18 21 8 25" fill="none" stroke="#04100a" stroke-width="2.5"/></svg></a>
+    <span class="progress" data-page-progress>0%</span>
+  </div>
+  <div class="navbar__right"><button class="sound" data-sound aria-pressed="false" aria-label="Som ambiente"><canvas width="80" height="80"></canvas></button><a class="cta is--accent" href="#start" data-scrollto="start"><span class="cta__t">COMEÇAR</span><span class="cta__i"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i></span></a></div>
+</header>
+
+<div class="menu" aria-hidden="true">
+  <div class="menu__layer" data-menu-toggle></div>
+  <nav class="menu__box">
+    <button class="menu__close" data-menu-toggle aria-label="Fechar menu">✕</button>
+    <div class="menu__wrap">
+      <div class="menu__title">NAVEGAÇÃO</div>
+      <ul class="menu__list"><li class="is--active"><a href="#0" data-scrollto="0">INÍCIO</a></li><li><a href="#b2b" data-scrollto="b2b">PARA CAFETERIAS</a></li><li><a href="#plans" data-scrollto="plans">PLANOS</a></li><li><a href="#how" data-scrollto="how">COMO FUNCIONA</a></li></ul>
+      <div class="menu__meta">Cafuné Café · demonstração<br>contato@cafune.example</div>
+      <div class="menu__cta"><a class="cta is--light is--full" href="mailto:contato@cafune.example"><span class="cta__t">Fale com a gente</span><span class="cta__i"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i></span></a></div>
+    </div>
+  </nav>
+</div>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+<canvas class="ribbon is--hero" aria-hidden="true"></canvas>
+<div class="scroller" id="top"><div class="content"><main>
+
+<section class="wrap">
+ <div class="sticky">
+  <section class="sec hero" data-section="hero" data-texture="hero">
+    <h1 class="hero__h1"><span class="grad is--top">SEU CAFÉ</span><span class="grad is--center">VIRA –</span><span class="grad is--bottom">PRÊMIO</span></h1>
+    <div class="hero__block"><p>O pão de queijo, o espresso, o pacote de grãos: tudo que você já pede passa a valer alguma coisa.</p><a class="btn" href="#start" data-scrollto="start"><span>começar</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+    <div class="hero__left"><p>O Cafuné liga a <em>sua rotina de café</em> a prêmios de verdade e dá à cafeteria um jeito novo de trazer o cliente de volta.</p></div>
+    <div class="hero__right">
+      <article class="glass hero__card" data-float><small>VISITAS</small><div class="hero__thumbs"><img src="./img/how-1.jpg" alt="" loading="lazy"><img src="./img/how-5.jpg" alt="" loading="lazy"></div><b class="grad">Ganhe prêmios de verdade</b></article>
+      <article class="glass hero__card" data-float><small>CARDÁPIO DE PRÊMIOS</small><div class="hero__thumbs"><img src="./img/item-1.jpg" alt="" loading="lazy"><img src="./img/item-2.jpg" alt="" loading="lazy"><img src="./img/item-4.jpg" alt="" loading="lazy"></div><b class="grad">40+ prêmios</b></article>
+    </div>
+  </section>
+
+  <section class="sec titles" data-section="titles">
+    <div class="titles__box">
+      <div class="titles__heading"><div class="titles__text" data-title><span class="grad">Peça</span></div><div class="titles__text" data-title><span class="grad">acumule</span></div><div class="titles__text" data-title><span class="grad">resgate</span></div></div>
+      <div class="orbit"><div class="orbit__item"><div><img src="./img/item-1.jpg" alt="" loading="lazy"></div></div><div class="orbit__item"><div><img src="./img/item-2.jpg" alt="" loading="lazy"></div></div><div class="orbit__item"><div><img src="./img/item-3.jpg" alt="" loading="lazy"></div></div><div class="orbit__item"><div><img src="./img/item-4.jpg" alt="" loading="lazy"></div></div><div class="orbit__item"><div><img src="./img/item-5.jpg" alt="" loading="lazy"></div></div><div class="orbit__item"><div><img src="./img/card-pao.jpg" alt="" loading="lazy"></div></div></div>
+    </div>
+  </section>
+
+  <section class="sec about" data-section="about">
+    <div class="head"><h2 class="grad">O que é o Cafuné?</h2><p>Um clube de fidelidade que transforma os seus hábitos de cafeteria em grãos, a nossa moeda.</p></div>
+    <div class="about__stage">
+      <svg class="about__path" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><path d="M110 250 C 250 120, 300 120, 370 190 S 520 300, 630 220 S 800 100, 890 160" fill="none"/></svg>
+      <div class="about__grid"><article class="about__card glass"><div class="about__top"><span>01/</span><strong>Visitas</strong></div><h3>Passe no balcão</h3><img src="./img/card-espresso.jpg" alt="Visitas" loading="lazy"></article><article class="about__card glass"><div class="about__top"><span>02/</span><strong>Doces</strong></div><h3>Peça um acompanhamento</h3><img src="./img/card-pao.jpg" alt="Doces" loading="lazy"></article><article class="about__card glass"><div class="about__top"><span>03/</span><strong>Grãos</strong></div><h3>Leve café para casa</h3><img src="./img/card-graos.jpg" alt="Grãos" loading="lazy"></article><article class="about__card glass"><div class="about__top"><span>04/</span><strong>Eventos</strong></div><h3>Reserve e participe</h3><img src="./img/card-reserva.jpg" alt="Eventos" loading="lazy"></article></div>
+    </div>
+  </section>
+
+  <section class="sec points" data-section="points">
+    <div class="points__box"><h2 class="grad">Grãos – a moeda do Cafuné</h2><p>Você recebe a cada pedido e troca por bebidas, doces e objetos da casa.</p></div>
+    <canvas class="coins" aria-hidden="true"></canvas>
+  </section>
+
+  <section class="sec how" data-section="how">
+    <div class="how__center">
+      <canvas class="how__particles" aria-hidden="true"></canvas>
+      <div class="how__panels glass"><div class="how__panel is--active"><h3 class="how__stat grad">1</h3><p class="how__desc">xícara no balcão</p><div class="how__bottom"><div><strong>08:12</strong><span>Horário</span></div><div><strong>120</strong><span>grãos</span></div></div></div><div class="how__panel"><h3 class="how__stat grad">3</h3><p class="how__desc">bebidas especiais</p><div class="how__bottom"><div><strong>24:00</strong><span>Na mesa</span></div><div><strong>210</strong><span>grãos</span></div></div></div><div class="how__panel"><h3 class="how__stat grad">250g</h3><p class="how__desc">levados para casa</p><div class="how__bottom"><div><strong>1 un.</strong><span>Pacote</span></div><div><strong>150</strong><span>grãos</span></div></div></div><div class="how__panel"><h3 class="how__stat grad">2</h3><p class="how__desc">amigos convidados</p><div class="how__bottom"><div><strong>45:00</strong><span>Encontro</span></div><div><strong>650</strong><span>grãos</span></div></div></div><div class="how__panel"><h3 class="how__stat grad">1</h3><p class="how__desc">café com doce</p><div class="how__bottom"><div><strong>16:30</strong><span>Horário</span></div><div><strong>280</strong><span>grãos</span></div></div></div></div>
+      <div class="how__images"><div class="how__image is--active"><img src="./img/how-1.jpg" alt="" loading="lazy"></div><div class="how__image"><img src="./img/how-2.jpg" alt="" loading="lazy"></div><div class="how__image"><img src="./img/how-3.jpg" alt="" loading="lazy"></div><div class="how__image"><img src="./img/how-4.jpg" alt="" loading="lazy"></div><div class="how__image"><img src="./img/how-5.jpg" alt="" loading="lazy"></div></div>
+    </div>
+    <div class="how__right"><span class="tagline" data-scramble>TIPO DE PEDIDO</span><button class="how__item is--active" data-activity="0" data-points="+120"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(35 16 16)" fill="currentColor"/><path d="M24 7C14 11 18 21 8 25" fill="none" stroke="#04100a" stroke-width="2.5"/></svg><span>Café do dia</span></button><button class="how__item" data-activity="1" data-points="+210"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(35 16 16)" fill="currentColor"/><path d="M24 7C14 11 18 21 8 25" fill="none" stroke="#04100a" stroke-width="2.5"/></svg><span>Latte art</span></button><button class="how__item" data-activity="2" data-points="+150"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(35 16 16)" fill="currentColor"/><path d="M24 7C14 11 18 21 8 25" fill="none" stroke="#04100a" stroke-width="2.5"/></svg><span>Pacote de grãos</span></button><button class="how__item" data-activity="3" data-points="+650"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(35 16 16)" fill="currentColor"/><path d="M24 7C14 11 18 21 8 25" fill="none" stroke="#04100a" stroke-width="2.5"/></svg><span>Trazer amigos</span></button><button class="how__item" data-activity="4" data-points="+280"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(35 16 16)" fill="currentColor"/><path d="M24 7C14 11 18 21 8 25" fill="none" stroke="#04100a" stroke-width="2.5"/></svg><span>Combo da tarde</span></button></div>
+    <div class="how__heading"><h2 class="grad">Pedidos</h2><p><em>Grãos</em> entram a cada visita. Quer mais?</p><a class="cta is--light" href="#plans" data-scrollto="plans"><span class="cta__t">ASSINE O TORRA</span><span class="cta__i"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i></span></a></div>
+  </section>
+
+  <section class="sec start" data-section="start">
+    <h2 class="start__title grad">Comece de graça</h2>
+    <div class="start__meta">
+      <div class="start__stack"><article class="start__card glass"><header><h3>Resgate o prêmio</h3><span>(03)</span></header><footer><h4>Troque grãos por café, doce ou caneca.</h4><p>Mostre o código no balcão e leve na hora.</p></footer></article><article class="start__card glass"><header><h3>Junte grãos</h3><span>(02)</span></header><footer><h4>Cada pedido vira grão.</h4><p>O saldo cresce sozinho a cada visita, sem cartão de papel.</p></footer></article><article class="start__card glass"><header><h3>Crie sua conta</h3><span>(01)</span></header><footer><h4>Só nome e celular.</h4><p>Leva menos de um minuto, direto no navegador.</p></footer></article></div>
+      <div class="sticker is--1"><img src="./img/item-1.jpg" alt="" loading="lazy"></div><div class="sticker is--2"><img src="./img/item-4.jpg" alt="" loading="lazy"></div><div class="sticker is--3"><img src="./img/item-2.jpg" alt="" loading="lazy"></div><div class="sticker is--4"><img src="./img/item-5.jpg" alt="" loading="lazy"></div><div class="sticker is--5"><img src="./img/item-3.jpg" alt="" loading="lazy"></div>
+    </div>
+    <div class="start__progress"><div class="start__bar"><i data-start-bar></i></div><div class="start__nums"><span class="flip" data-start-current></span>/<span>03</span></div></div>
+  </section>
+
+  <div class="loader">
+    <p class="grad">PASSANDO UM CAFÉ</p>
+    <div class="loader__num"><span class="flip" data-loader-current></span>/100</div>
+    <div class="loader__logo is--left"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(35 16 16)" fill="currentColor"/><path d="M24 7C14 11 18 21 8 25" fill="none" stroke="#04100a" stroke-width="2.5"/></svg><span data-loader-fill><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(35 16 16)" fill="currentColor"/><path d="M24 7C14 11 18 21 8 25" fill="none" stroke="#04100a" stroke-width="2.5"/></svg></span></div>
+  </div>
+ </div>
+ <div class="guide is--long" data-guide="titles" data-texture="bg-1" id="titles"></div>
+ <div class="guide" data-guide="about" data-texture="bg-2" id="about"></div>
+ <div class="guide" data-guide="points" data-texture="bg-3" id="points"></div>
+ <div class="guide" data-guide="how" data-texture="bg-2" id="how"></div>
+ <div class="guide is--longer" data-guide="start" data-texture="bg-1" id="start"></div>
+</section>
+
+<section class="cards">
+  <div class="cards__box">
+    <section class="cards__pin"><div class="cards__tilt"><article class="card glass">
+      <header><h2 class="grad">Grãos grátis por voltar</h2><span>(01)</span></header>
+      <div class="card__footer"><p>Visitas, indicações e aniversário<br>entram no saldo<br>sem cartão de papel.</p><div><i class="square"></i><span data-scramble="scroll">Para quem volta sempre.</span></div><a class="cta is--light" href="#plans" data-scrollto="plans"><span class="cta__t">ASSINE O TORRA</span><span class="cta__i"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i></span></a></div>
+      <div class="card__grid"><img src="./img/how-1.jpg" alt="" loading="lazy"><img src="./img/how-2.jpg" alt="" loading="lazy"><img src="./img/how-4.jpg" alt="" loading="lazy"><img src="./img/how-5.jpg" alt="" loading="lazy"></div>
+    </article></div></section>
+    <article class="card glass is--second">
+      <header><h2 class="grad">Escolha seu prêmio</h2><span>(02)</span></header>
+      <div class="card__lists"><div><h3><i class="square"></i><span data-scramble="scroll">Bebidas</span></h3><p>Espresso<br>Coado<br>Gelados</p></div><div><h3><i class="square"></i><span data-scramble="scroll">Doces</span></h3><p>Pão de queijo<br>Bolo do dia</p></div><div><h3><i class="square"></i><span data-scramble="scroll">Grãos</span></h3><p>Lote da casa<br>Edição especial</p></div><div><h3><i class="square"></i><span data-scramble="scroll">Objetos</span></h3><p>Caneca<br>Copo térmico</p></div><div><h3><i class="square"></i><span data-scramble="scroll">Oficinas</span></h3><p>Degustação</p></div><div><h3><i class="square"></i><span data-scramble="scroll">Surpresa</span></h3><p><span class="hidden-prize">EM BREVE</span></p></div></div>
+      <div class="card__wide"><img src="./img/card-graos.jpg" alt="" loading="lazy"><img src="./img/card-reserva.jpg" alt="" loading="lazy"></div>
+    </article>
+  </div>
+</section>
+
+<section class="wrap">
+ <div class="sticky">
+  <section class="sec skins" data-section="skins">
+    <div class="skins__slider" data-slider data-lenis-prevent><button class="skins__item" data-index="0">Canecas</button><button class="skins__item" data-index="1">Grãos</button><button class="skins__item" data-index="2">Métodos</button><button class="skins__item" data-index="3">Doces</button><button class="skins__item" data-index="4">Copos</button></div>
+    <div class="skins__center">
+      <div class="skins__media"><div class="skins__m" data-active><img src="./img/item-1.jpg" alt=""></div><div class="skins__m"><img src="./img/item-1.jpg" alt=""></div></div>
+      <div class="skins__tabs"><button data-index="0">Canecas</button><button data-index="1">Grãos</button><button data-index="2">Métodos</button><button data-index="3">Doces</button><button data-index="4">Copos</button></div>
+      <div class="skins__counter"><button data-prev aria-label="Prêmio anterior">‹</button><span><b data-cno>01</b>/05</span><button data-next aria-label="Próximo prêmio">›</button></div>
+    </div>
+    <aside class="skins__card glass"><div data-card><div class="skins__title" data-title-item></div><div class="skins__sub" data-sub></div><div class="skins__origin" data-origin></div><div class="skins__tag" data-tag></div></div></aside>
+    <p class="skins__meta" data-scramble><em>40+</em> prêmios no cardápio</p>
+  </section>
+
+  <section class="sec b2b" data-section="b2b">
+    <div class="b2b__heading"><h2><span class="grad is--top">Leve prêmios</span><span class="grad is--center">de verdade</span><span class="grad is--bottom">ao balcão</span></h2><p>O Cafuné liga o hábito do seu cliente a recompensas que você escolhe, sem aparelho novo no caixa.</p><a class="cta is--light" href="mailto:contato@cafune.example"><span class="cta__t">Fale com a gente</span><span class="cta__i"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i></span></a></div>
+    <p class="b2b__meta" data-scramble><em>40+</em> modelos de prêmio prontos</p>
+  </section>
+
+  <section class="sec steps" data-section="steps">
+    <div class="steps__left"><h2 class="grad">Como funciona para cafeterias</h2><p>Quatro passos, do primeiro pedido à volta do cliente.</p></div>
+    <div class="steps__center"><div class="steps__image is--active"><img src="./img/steps.jpg" alt="" loading="lazy"></div><div class="steps__image"><img src="./img/how-2.jpg" alt="" loading="lazy"></div><div class="steps__image"><img src="./img/how-4.jpg" alt="" loading="lazy"></div><div class="steps__image"><img src="./img/how-1.jpg" alt="" loading="lazy"></div></div>
+    <div class="steps__right"><div class="steps__bar"><i class="steps__thumb"></i></div><ul><li><button class="step is--active"><span>PASSO 1</span><h3>Visita</h3><p>O cliente pede o café de sempre e informa o celular.</p></button></li><li><button class="step"><span>PASSO 2</span><h3>Acúmulo</h3><p>Cada pedido soma grãos no saldo dele, na hora.</p></button></li><li><button class="step"><span>PASSO 3</span><h3>Troca</h3><p>Ele troca os grãos por prêmios que você escolhe.</p></button></li><li><button class="step"><span>PASSO 4</span><h3>Retorno</h3><p>Você acompanha quem voltou e quanto isso rendeu.</p></button></li></ul></div>
+  </section>
+
+  <section class="sec calc" data-section="calc">
+    <h2 class="calc__title"><span class="grad is--top">Calcule quanto</span><span class="grad is--center">dá para ganhar</span><span class="grad is--bottom">com o Cafuné</span></h2>
+    <div class="calc__cards">
+      <div class="calc__outs">
+        <div class="glass"><span data-out="rotulo"></span><b data-out="total"></b><small data-out="media"></small></div>
+        <div class="glass"><span>Membros no fim do período</span><b data-out="membros"></b></div>
+        <div class="glass"><span>Receita extra no último mês</span><b data-out="ultimo"></b></div>
+      </div>
+      <div class="calc__params glass">
+        <span class="tagline">PARÂMETROS</span>
+        <label>Clientes por mês <b class="grad" data-out="clientes"></b><input type="range" data-in="clientes" min="500" max="20000" step="100" value="3000"><span class="range__ends"><span>500</span><span>20 mil</span></span></label>
+        <label>Adesão inicial ao clube <b class="grad" data-out="adesao"></b><input type="range" data-in="adesao" min="5" max="50" step="1" value="20"><span class="range__ends"><span>5%</span><span>50%</span></span></label>
+        <div class="calc__periods"><button class="is--active" data-months="12">1 ano</button><button class="" data-months="24">2 anos</button><button class="" data-months="36">3 anos</button></div>
+        <a class="cta is--accent is--full" href="mailto:contato@cafune.example"><span class="cta__t">Avaliar parceria</span><span class="cta__i"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></i></span></a>
+        <small>Números ilustrativos de demonstração.</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec join" data-section="cta">
+    <div class="join__box"><h2 class="grad">Traga o Cafuné para sua cafeteria</h2><p>Deixe seu contato e enviamos o material com as condições.</p><a class="btn" href="mailto:contato@cafune.example"><span>Receber o material</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
+    <div class="repel is--left" data-repel><div class="repel__card"><div><img src="./img/item-1.jpg" alt="" loading="lazy"></div></div><div class="repel__card"><div><img src="./img/item-2.jpg" alt="" loading="lazy"></div></div><div class="repel__card"><div><img src="./img/item-3.jpg" alt="" loading="lazy"></div></div><div class="repel__card"><div><img src="./img/item-4.jpg" alt="" loading="lazy"></div></div><div class="repel__card"><div><img src="./img/item-5.jpg" alt="" loading="lazy"></div></div></div>
+    <div class="repel is--right" data-repel><div class="repel__card"><div><img src="./img/how-1.jpg" alt="" loading="lazy"></div></div><div class="repel__card"><div><img src="./img/how-2.jpg" alt="" loading="lazy"></div></div><div class="repel__card"><div><img src="./img/how-3.jpg" alt="" loading="lazy"></div></div><div class="repel__card"><div><img src="./img/how-4.jpg" alt="" loading="lazy"></div></div><div class="repel__card"><div><img src="./img/how-5.jpg" alt="" loading="lazy"></div></div></div>
+  </section>
+
+  <section class="sec plans" data-section="plans">
+    <article class="plan glass"><h3 class="grad">GRÃO</h3><div class="plan__cost"><strong>R$ 0</strong><span>/mês</span></div><ul><li class="">Grãos em todo pedido</li><li class="">Saldo no celular</li><li class="">Prêmios da casa</li><li class="is--off">Prêmios exclusivos</li></ul><button class="btn3" type="button"><i></i><span>EM BREVE <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></button></article><article class="plan glass is--active"><h3 class="grad">TORRA</h3><div class="plan__cost"><strong>R$ 29</strong><span>/mês</span></div><ul><li class="">Tudo do plano Grão</li><li class="">Grãos em dobro</li><li class="">1 café coado por semana</li><li class="">Prêmios exclusivos</li><li class="">Pré-venda de lotes especiais</li></ul><button class="btn3" type="button"><i></i><span>EM BREVE <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></button></article>
+  </section>
+ </div>
+ <div class="guide" data-guide="skins" data-texture="bg-3" id="skins"></div>
+ <div class="guide" data-guide="b2b" data-texture="steps" id="b2b"></div>
+ <div class="guide" data-guide="steps" data-texture="bg-2" id="steps"></div>
+ <div class="guide" data-guide="calc" data-texture="calc" id="calc"></div>
+ <div class="guide" data-guide="cta" data-texture="bg-3" id="cta"></div>
+ <div class="guide" data-guide="plans" data-texture="bg-1" id="plans"></div>
+</section>
+
+<section class="seq" data-footer-prev>
+  <canvas class="seq__canvas" aria-hidden="true"></canvas>
+  <div class="seq__titles"><div class="seq__title" data-title><p>Cada gole</p></div><div class="seq__title" data-title><p>vira grão</p></div><div class="seq__title" data-title><p>e grão vira <span>café</span> <span>de novo</span></p></div></div>
+</section>
+
+<section class="faqs">
+  <canvas class="ribbon is--faq" aria-hidden="true"></canvas>
+  <h2 class="grad">Perguntas frequentes</h2>
+  <ul><li class="faq glass"><button aria-expanded="false">Como junto grãos?<i></i></button><div class="faq__a"><div><p>Informe o celular no caixa. Os grãos entram no saldo assim que o pedido é pago.</p></div></div></li><li class="faq glass"><button aria-expanded="false">Preciso baixar um aplicativo?<i></i></button><div class="faq__a"><div><p>Não. A conta funciona direto no navegador.</p></div></div></li><li class="faq glass"><button aria-expanded="false">Os grãos vencem?<i></i></button><div class="faq__a"><div><p>Nesta demonstração, valem por 12 meses depois da última visita.</p></div></div></li><li class="faq glass"><button aria-expanded="false">Posso cancelar o plano Torra?<i></i></button><div class="faq__a"><div><p>Sim, quando quiser. O saldo de grãos continua com você.</p></div></div></li><li class="faq glass"><button aria-expanded="false">O Cafuné existe?<i></i></button><div class="faq__a"><div><p>É uma marca fictícia: preços, números e prêmios são ilustrativos.</p></div></div></li></ul>
+</section>
+
+<footer class="footer">
+  <h2 class="footer__brand grad" data-reveal><span>C</span><span>A</span><span>F</span><span>U</span><span>N</span><span>É</span></h2>
+  <div class="footer__row" data-reveal><button class="btn" data-scrollto="0"><span>Voltar ao topo</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><a href="/privacidade.html">Política de privacidade</a><span>Marca fictícia · valores ilustrativos</span></div>
+</footer>
+</main></div></div>
+</body>
+</html>

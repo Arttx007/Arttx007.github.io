@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Torre Farol: projeto conceito de um empreendimento comercial no Recife, com a torre e a região em 3D.">
+<title>A região — Torre Farol (projeto conceito)</title>
+<link rel="icon" href="./icons/farol.svg" type="image/svg+xml">
+
+  <script type="module" crossorigin src="./assets/main-B3xJKY76.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-aR2cYiWJ.css">
+</head>
+<body data-pagina="regiao">
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="veil"></div>
+
+<a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+<button class="nav-btn" data-open="menu"><i></i><i></i><i></i><span>Menu</span></button>
+<div class="bar" aria-hidden="true"><i></i></div>
+
+
+<main id="page">
+  <section class="hero" id="top">
+    <div class="hero-in">
+      <div class="hero-title reveal">
+        <span class="over">Torre</span>
+        <h1>Farol</h1>
+      </div>
+      <div class="wrap grid hero-text reveal">
+        <p class="cue hero-cue"><b>Role a página</b><br>Para explorar a torre</p>
+        <p class="hero-p"><b>Mesma cidade</b>. <b>Novo horizonte</b>.<br>Trinta e oito andares de escritórios, praça aberta e um mirante de onde se vê o rio, o porto e o mar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro" id="regiao">
+    <div class="wrap grid">
+      <div class="card">
+        <h2 class="reveal">Perto de tudo que importa</h2>
+        <p class="lead reveal">No coração do Recife, entre o rio e o mar. Quem trabalha na Farol chega ao almoço a pé e ao aeroporto antes do café esfriar.</p>
+        <p class="lead dim reveal">Tempo de carro (ilustrativo):</p>
+        <div class="infos reveal">
+          <figure><img src="./icons/aviao.svg" alt=""><figcaption>Aeroporto, 18 min</figcaption></figure>
+          <figure><img src="./icons/praia.svg" alt=""><figcaption>Boa Viagem, 12 min</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="espacos" data-abre="overlay">
+    <div class="sticky">
+      <div class="wrap services-in reveal">
+        <p class="over">Torre <b>Farol</b></p>
+        <h2 aria-label="Espaços" data-split>Espaços</h2>
+        <button class="btn" data-open="overlay" aria-label="Conhecer os espaços">Conhecer <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="partners" id="ficha">
+    <div class="wrap grid">
+      <div class="partners-title reveal">
+        <h2>Parceiros do projeto</h2>
+        <p class="lead">Projeto conceito: a torre e as empresas ao lado não existem. Elas mostram como a página apresentaria quem faz a sua obra.</p>
+      </div>
+      <ul class="partners-list reveal">
+        <li><span>Arquitetura</span><img src="./media/parceiro-1.svg" alt="Ateliê Maré (fictício)"></li>
+        <li><span>Estrutura</span><img src="./media/parceiro-2.svg" alt="Pilar &amp; Viga (fictício)"></li>
+        <li><span>Interiores</span><img src="./media/parceiro-3.svg" alt="Casa Norte (fictício)"></li>
+        <li><span>Sustentabilidade</span><img src="./media/parceiro-4.svg" alt="Mangue Verde (fictício)"></li>
+        <li><span>Gestão da obra</span><img src="./media/parceiro-5.svg" alt="Farol Obras (fictício)"></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="next">
+    <div class="wrap grid">
+      <div class="next-box">
+        <p class="cue next-cue"><b>Continue</b><br>explorando</p>
+        <span class="count">03</span>
+        <p class="next-title">Sobre</p>
+        <a class="btn" href="sobre.html" aria-label="Descobrir a página Sobre">Descobrir <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<p class="cue mobile-cue"><b>Role</b><br>Para explorar</p>
+<button class="more" aria-expanded="false" aria-label="Rodapé"><svg><use href="./icons/sprite.svg#cross-icon"/></svg></button>
+<footer>
+  <div>
+    <span>© 2026 Torre Farol. Projeto conceito, empreendimento fictício.</span>
+    <nav><a href="https://arttx007.github.io/" target="_blank" rel="noopener">Feito por Arthur Mendes</a></nav>
+  </div>
+  <div class="social">
+    <a href="https://github.com/Arttx007" target="_blank" rel="noopener" aria-label="GitHub de Arthur Mendes">GitHub</a>
+    <hr>
+    <button class="audio" aria-pressed="false" aria-label="Música"><svg><use href="./icons/sprite.svg#audio-icon"/></svg></button>
+  </div>
+</footer>
+<audio src="./media/music.mp3" loop preload="none"></audio>
+
+<div class="cursor" aria-hidden="true">
+  <svg viewBox="0 0 230 230"><circle cx="115" cy="115" r="114"/><circle class="ring" cx="115" cy="115" r="114" pathLength="1"/></svg>
+  <i></i><span>Clique e role</span>
+</div>
+
+<dialog id="menu" aria-label="Menu" data-lenis-prevent>
+  <video muted loop playsinline preload="none" aria-hidden="true"></video>
+  <a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+  <button class="close" aria-label="Fechar"></button>
+  <nav class="wrap">
+    <div class="menu-main">
+      <a href="index.html">O projeto</a>
+      <a href="espacos.html">Os espaços</a>
+      <a href="regiao.html">A região</a>
+    </div>
+    <div class="menu-side">
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </nav>
+</dialog>
+
+
+<dialog id="overlay" class="painel" aria-label="Os espaços" data-lenis-prevent>
+  <div class="ov-chrome">
+    <svg class="ov-logo"><use href="./icons/sprite.svg#logo"/></svg>
+    <button class="close" aria-label="Fechar"></button>
+  </div>
+  <div class="ov-scroll" tabindex="-1" autofocus>
+    <div class="ov-in">
+      <header class="ov-title"><p class="over">Os espaços</p><h2>Um bairro em pé</h2></header>
+      <div class="pair first">
+        <p class="lead">Trabalho, comida e descanso no mesmo endereço, ligados por elevador em vez de trânsito.</p>
+        <p>Os escritórios ficam na torre, o comércio e a comida ficam na base, e a praça liga tudo à rua. Quem passa o dia ali não precisa pegar o carro para almoçar.</p>
+      </div>
+      <img class="poster" src="./media/torre.jpg" alt="Maquete 3D da Torre Farol entre quadras brancas e avenidas ciano" loading="lazy">
+      <div class="gallery">
+        <figure><img src="./media/praca.jpg" alt="Maquete 3D da base da torre" loading="lazy"><figcaption>Na base, uma estrutura aberta recebe lojas, restaurantes e a praça.</figcaption></figure>
+        <figure><img src="./media/mirante.jpg" alt="Maquete 3D do alto da torre" loading="lazy"><figcaption>No topo, o mirante que dá nome à torre fica aceso a noite toda.</figcaption></figure>
+        <figure><img src="./media/cidade.jpg" alt="Maquete 3D vista de cima, com as avenidas ao redor" loading="lazy"><figcaption>Ao redor, as avenidas ligam a torre ao centro, ao porto e à praia.</figcaption></figure>
+      </div>
+      <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+      <div class="pair"><h3>Para respirar</h3><p>Terraços com plantas entre os andares e uma praça sombreada no térreo, abertos a quem trabalha ali e a quem só está passando.</p></div>
+      <div class="pair reverse"><h3>Para se mexer</h3><p>Academia, vestiários e bicicletário no embasamento, para quem vem pedalando ou prefere treinar antes da primeira reunião.</p></div>
+      <div class="pair"><h3>Para parar um pouco</h3><p>Cafés e restaurantes nos terraços, com mesas ao ar livre voltadas para o pôr do sol.</p></div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>

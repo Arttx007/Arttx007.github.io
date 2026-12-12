@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sobre a Torre Farol: um projeto conceito, sua visão, sustentabilidade e arquitetura.">
+<title>Sobre — Torre Farol (projeto conceito)</title>
+<link rel="icon" href="./icons/farol.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/main-B3xJKY76.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-aR2cYiWJ.css">
+</head>
+<body data-pagina="sobre">
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="veil"></div>
+
+<a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+<button class="nav-btn" data-open="menu"><i></i><i></i><i></i><span>Menu</span></button>
+<div class="bar" aria-hidden="true"><i></i></div>
+
+
+<main id="page">
+  <section class="hero" data-cena>
+    <div class="hero-in">
+      <div class="hero-title reveal">
+        <span class="over">Sobre a</span>
+        <h1>Farol</h1>
+      </div>
+      <div class="wrap grid hero-text reveal">
+        <p class="cue hero-cue"><b>Role a página</b><br>Para saber quem somos</p>
+        <p class="hero-p"><b>Um projeto conceito</b> sobre como um prédio de escritórios pode <b>tratar bem a cidade</b> e quem trabalha nele.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco direita" data-cena>
+    <div class="wrap grid">
+      <div class="texto reveal">
+        <p class="lead">A Torre Farol não existe. Ela é um projeto conceito: um site completo para um empreendimento que poderia estar no centro do Recife.</p>
+        <p>O desenho, as imagens e os textos foram feitos para mostrar como uma construtora apresentaria uma obra grande na internet, com 3D que reage à rolagem e páginas que contam o projeto uma parte de cada vez.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tema" data-cena>
+    <div class="wrap grid">
+      <div class="texto reveal">
+        <h2>Visão</h2>
+        <p>Um endereço de trabalho onde dá vontade de chegar cedo: perto de tudo, com sombra, árvore e lugar para sentar antes de subir.</p>
+      </div>
+      <img class="reveal" src="./media/foto-bairro.jpg" alt="A torre no meio do bairro" loading="lazy">
+      <p class="frase reveal">A cidade entra pela porta da frente e sobe com a gente.</p>
+    </div>
+  </section>
+
+  <section class="tema invertido" data-cena>
+    <div class="wrap grid">
+      <div class="texto reveal">
+        <h2>Sustentabilidade</h2>
+        <p>Gastar menos começa no desenho: lajes que fazem sombra, vãos por onde o vento passa e jardins regados com a água da chuva.</p>
+      </div>
+      <img class="reveal" src="./media/foto-terraco.jpg" alt="Terraço com deck de madeira e jardim" loading="lazy">
+      <p class="frase reveal">A energia mais limpa é a que o prédio não precisa gastar.</p>
+    </div>
+  </section>
+
+  <section class="tema" data-cena>
+    <div class="wrap grid">
+      <div class="texto reveal">
+        <h2>Arquitetura</h2>
+        <p>Três volumes de vidro, deslocados entre si, sobre uma base aberta à rua. A forma vem do uso: cada recuo é um terraço.</p>
+      </div>
+      <img class="reveal" src="./media/foto-entardecer.jpg" alt="A torre ao entardecer" loading="lazy">
+      <p class="frase reveal">Um farol serve para ser visto e para mostrar o caminho.</p>
+    </div>
+  </section>
+
+  <section class="convite" data-cena>
+    <div class="wrap reveal">
+      <h2>Vamos construir um futuro melhor juntos</h2>
+      <p class="botoes">
+        <a class="btn" href="contato.html">Falar com a gente <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></a>
+        <a class="btn vazado" href="https://arttx007.github.io" target="_blank" rel="noopener">Ver o portfólio <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<p class="cue mobile-cue"><b>Role</b><br>Para explorar</p>
+<button class="more" aria-expanded="false" aria-label="Rodapé"><svg><use href="./icons/sprite.svg#cross-icon"/></svg></button>
+<footer>
+  <div>
+    <span>© 2026 Torre Farol. Projeto conceito, empreendimento fictício.</span>
+    <nav><a href="https://arttx007.github.io/" target="_blank" rel="noopener">Feito por Arthur Mendes</a></nav>
+  </div>
+  <div class="social">
+    <a href="https://github.com/Arttx007" target="_blank" rel="noopener" aria-label="GitHub de Arthur Mendes">GitHub</a>
+    <hr>
+    <button class="audio" aria-pressed="false" aria-label="Música"><svg><use href="./icons/sprite.svg#audio-icon"/></svg></button>
+  </div>
+</footer>
+<audio src="./media/music.mp3" loop preload="none"></audio>
+
+<div class="cursor" aria-hidden="true">
+  <svg viewBox="0 0 230 230"><circle cx="115" cy="115" r="114"/><circle class="ring" cx="115" cy="115" r="114" pathLength="1"/></svg>
+  <i></i><span>Clique e role</span>
+</div>
+
+<dialog id="menu" aria-label="Menu" data-lenis-prevent>
+  <video muted loop playsinline preload="none" aria-hidden="true"></video>
+  <a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+  <button class="close" aria-label="Fechar"></button>
+  <nav class="wrap">
+    <div class="menu-main">
+      <a href="index.html">O projeto</a>
+      <a href="espacos.html">Os espaços</a>
+      <a href="regiao.html">A região</a>
+    </div>
+    <div class="menu-side">
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </nav>
+</dialog>
+
+</body>
+</html>

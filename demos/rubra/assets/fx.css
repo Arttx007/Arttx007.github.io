@@ -1,0 +1,53 @@
+/* Animações extras da Rubra */
+
+/* 1. Prédio montado pela rolagem */
+.rise { height: 320vh; position: relative; }
+.rise-stick { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; align-items: center; overflow: hidden;
+  background: radial-gradient(60% 60% at 68% 55%, rgba(229, 38, 43, .16), transparent 70%); }
+.rise-in { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; width: 100%; }
+.rise-copy h2 { margin: 14px 0 28px; }
+.rise-count { display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px; color: var(--mut); }
+.rise-count b { font: 700 clamp(64px, 9vw, 128px)/1 var(--f-head); color: var(--tx); font-variant-numeric: tabular-nums; }
+.rise-svg { width: 100%; height: min(78vh, 640px); }
+.rise-svg .floor { transition: opacity .35s var(--ease), transform .5s var(--ease); opacity: 0; transform: translateY(-90px); }
+.rise-svg .floor.on { opacity: 1; transform: none; }
+.rise-svg .win { fill: #24242c; transition: fill .6s; }
+.rise-svg.done .win.lit { fill: #ff4a45; }
+
+/* 2. Faixa de palavras que anda com a rolagem */
+.bigband { overflow: hidden; padding: 48px 0; border-block: 1px solid var(--line); }
+.bigband p { white-space: nowrap; width: max-content; margin: 0; font: 700 clamp(44px, 8vw, 118px)/1.12 var(--f-head); will-change: transform; }
+.bigband p:first-child { color: #d8222c; }
+.bigband p:last-child { color: transparent; -webkit-text-stroke: 1px var(--line3); }
+
+/* 3. Tabela comparativa em cascata */
+.fx .cmp-table tbody tr { opacity: 0; transform: translateX(-28px); transition: opacity .5s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--i) * .09s); }
+.fx .cmp-table.in tbody tr { opacity: 1; transform: none; }
+.fx .cmp-table tbody i { scale: 0; transition: scale .45s cubic-bezier(.3, 1.8, .4, 1); transition-delay: calc(var(--i) * .09s + .25s); }
+.fx .cmp-table.in tbody i { scale: 1; }
+
+@media (max-width: 760px) {
+  .rise-in { grid-template-columns: 1fr; gap: 8px; }
+  .rise-copy h2 { margin: 8px 0; }
+  .rise-count { margin-bottom: 4px; }
+  .rise-svg { height: 42vh; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rise { height: auto; }
+  .rise-stick { position: static; height: auto; padding: 80px 0; }
+  .rise-svg .floor, .fx .cmp-table tbody tr, .fx .cmp-table tbody i { transition: none; }
+}
+
+/* texto vermelho sobre selo escuro perdia contraste */
+.cmp-label.r { color: #fff; background: rgba(190, 20, 32, .92); }
+
+/* celular deitado: texto e prédio lado a lado, abaixo da nav */
+@media (max-height: 520px) and (orientation: landscape) {
+  .rise-stick { padding-top: 66px; }
+  .rise-in { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .rise-copy h2 { font-size: 24px; margin: 6px 0; }
+  .rise-count { margin-bottom: 4px; }
+  .rise-count b { font-size: 48px; }
+  .rise-copy .lead { font-size: 14px; }
+  .rise-svg { height: calc(100svh - 90px); }
+}
