@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Demonstração Rubra · Tour 3D</title>
+<link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<div id="app"><p class="loading" id="loading">Montando a maquete…</p></div>
+<script type="module">
+  const demos = ['duasluas', 'prumo', 'remanso', 'solsticio'];
+  const asked = new URLSearchParams(location.search).get('d');
+  const key = demos.includes(asked) ? asked : demos[0];
+  try {
+    const demo = await import(`./${key}.js`);
+    document.title = `${demo.brand.title} · Demonstração Rubra`;
+    document.body.dataset.theme = demo.brand.theme;
+    await document.fonts.ready;
+    demo.start(document.getElementById('app'));
+    document.getElementById('loading').remove();
+  } catch (err) {
+    document.getElementById('loading').textContent = 'Não foi possível abrir o 3D neste navegador.';
+    console.error(err);
+  }
+</script>
+</body>
+</html>

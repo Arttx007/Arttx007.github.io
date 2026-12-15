@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Torre Farol: projeto conceito de uma torre comercial no Recife, com cenas 3D guiadas pela rolagem.">
+<title>Torre Farol — projeto conceito</title>
+<link rel="icon" href="./icons/farol.svg" type="image/svg+xml">
+
+  <script type="module" crossorigin src="./assets/main-B3xJKY76.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-aR2cYiWJ.css">
+</head>
+<body data-pagina="inicio">
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="veil"></div>
+
+<a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+<button class="nav-btn" data-open="menu"><i></i><i></i><i></i><span>Menu</span></button>
+<div class="bar" aria-hidden="true"><i></i></div>
+
+
+<main id="page">
+  <section class="hero" data-cena>
+    <div class="hero-in">
+      <div class="hero-title reveal">
+        <span class="over">A mudança é</span>
+        <h1>Torre Farol</h1>
+      </div>
+      <div class="wrap grid hero-text reveal">
+        <p class="cue hero-cue"><b>Role a página</b><br>Para conhecer o projeto</p>
+        <p class="hero-p"><b>Uma torre de escritórios</b> no Recife, <b>pensada de dentro para fora</b>.<br>Três volumes, jardins entre eles e um mirante aceso no alto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="projeto" data-cena>
+    <div class="wrap grid">
+      <div class="degrau reveal">
+        <p class="over">Torre Farol</p>
+        <h2>O projeto</h2>
+        <p class="lead">Trinta e oito andares e 130 metros de altura em um endereço que se vê de longe.</p>
+        <p>A Farol foi desenhada como três volumes empilhados e levemente deslocados. Cada deslocamento vira um terraço com sombra, planta e vento.</p>
+        <p>Na base, um embasamento aberto à rua. No topo, a luz que dá nome à torre. No meio, lajes livres para cada empresa montar o escritório do seu jeito.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="vitrine" data-cena>
+    <div class="wrap grid">
+      <div class="destaques reveal" role="group" aria-label="Destaques do projeto">
+        <div class="destaque">
+          <img src="./media/foto-saguao.jpg" alt="Saguão com balcão claro e parede de ripas de madeira">
+          <h3>Escritórios de alto padrão</h3>
+          <p>Pé-direito generoso, piso elevado e fachada de vidro do chão ao teto.</p>
+        </div>
+        <div class="destaque" hidden>
+          <img src="./media/foto-torre.jpg" alt="A torre vista da rua, em três volumes de vidro" loading="lazy">
+          <h3>130 metros de altura</h3>
+          <p>Um ponto de referência no horizonte do Recife, entre o rio e o mar.</p>
+        </div>
+        <div class="destaque" hidden>
+          <img src="./media/foto-bairro.jpg" alt="A torre no meio do bairro, vista de cima" loading="lazy">
+          <h3>Vista em 360 graus</h3>
+          <p>Cada face da torre olha para um lado da cidade, sem vizinho colado.</p>
+        </div>
+        <div class="destaque" hidden>
+          <img src="./media/foto-lounge.jpg" alt="Lounge com sofás, tapete e luminárias" loading="lazy">
+          <h3>Plantas sob medida</h3>
+          <p>Lajes sem pilares no miolo, que se dividem ou se juntam conforme a equipe cresce.</p>
+        </div>
+        <div class="destaque" hidden>
+          <img src="./media/foto-recepcao.jpg" alt="Recepção com balcão e pilares" loading="lazy">
+          <h3>Saguões em vários níveis</h3>
+          <p>Recepções separadas para cada grupo de andares, sem fila única no térreo.</p>
+        </div>
+        <div class="destaque" hidden>
+          <img src="./media/foto-terraco.jpg" alt="Terraço com deck de madeira e jardim" loading="lazy">
+          <h3>Meta de baixo consumo</h3>
+          <p>Sombra das próprias lajes, ventilação cruzada nos terraços e reuso de água no projeto.</p>
+        </div>
+        <div class="destaque" hidden>
+          <img src="./media/foto-base.jpg" alt="Embasamento envidraçado com árvores na cobertura" loading="lazy">
+          <h3>Ar e luz de verdade</h3>
+          <p>Filtragem do ar nas áreas fechadas e luz natural em todas as estações de trabalho.</p>
+        </div>
+        <div class="destaque" hidden>
+          <img src="./media/foto-entardecer.jpg" alt="A torre iluminada ao entardecer" loading="lazy">
+          <h3>No centro dos negócios</h3>
+          <p>Bancos, porto digital, restaurantes e transporte a poucos minutos.</p>
+        </div>
+        <div class="controles">
+          <button class="seta voltar" data-anterior aria-label="Destaque anterior"><svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></button>
+          <p class="contador" aria-live="polite"><b>01</b> / 08</p>
+          <button class="seta" data-proximo aria-label="Próximo destaque"><svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="volumes" data-cena>
+    <div class="wrap">
+      <h2 class="titulo-meio reveal">Um desenho que eleva a vista e a ambição</h2>
+      <div class="flutuantes">
+        <svg class="fios" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M22 17 H50 V50 H78 M78 50 H50 V83 H24"/></svg>
+        <figure class="reveal"><img src="./media/foto-torre.jpg" alt="Os três volumes da torre" loading="lazy"><figcaption>Três volumes dão à torre uma silhueta que não se confunde com nenhuma outra.</figcaption></figure>
+        <figure class="reveal"><img src="./media/foto-terraco.jpg" alt="Terraço com deck de madeira e jardim" loading="lazy"><figcaption>Os terraços trazem o lado de fora para o meio do dia de trabalho.</figcaption></figure>
+        <figure class="reveal"><img src="./media/foto-base.jpg" alt="A base elevada com marquise" loading="lazy"><figcaption>O embasamento marca a chegada e devolve a calçada para quem passa.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="next" data-cena>
+    <div class="wrap grid">
+      <div class="next-box">
+        <p class="cue next-cue"><b>Continue</b><br>explorando</p>
+        <span class="count">01</span>
+        <p class="next-title">Os espaços</p>
+        <a class="btn" href="espacos.html" aria-label="Descobrir os espaços">Descobrir <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<p class="cue mobile-cue"><b>Role</b><br>Para explorar</p>
+<button class="more" aria-expanded="false" aria-label="Rodapé"><svg><use href="./icons/sprite.svg#cross-icon"/></svg></button>
+<footer>
+  <div>
+    <span>© 2026 Torre Farol. Projeto conceito, empreendimento fictício.</span>
+    <nav><a href="https://arttx007.github.io/" target="_blank" rel="noopener">Feito por Arthur Mendes</a></nav>
+  </div>
+  <div class="social">
+    <a href="https://github.com/Arttx007" target="_blank" rel="noopener" aria-label="GitHub de Arthur Mendes">GitHub</a>
+    <hr>
+    <button class="audio" aria-pressed="false" aria-label="Música"><svg><use href="./icons/sprite.svg#audio-icon"/></svg></button>
+  </div>
+</footer>
+<audio src="./media/music.mp3" loop preload="none"></audio>
+
+<div class="cursor" aria-hidden="true">
+  <svg viewBox="0 0 230 230"><circle cx="115" cy="115" r="114"/><circle class="ring" cx="115" cy="115" r="114" pathLength="1"/></svg>
+  <i></i><span>Clique e role</span>
+</div>
+
+<dialog id="menu" aria-label="Menu" data-lenis-prevent>
+  <video muted loop playsinline preload="none" aria-hidden="true"></video>
+  <a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+  <button class="close" aria-label="Fechar"></button>
+  <nav class="wrap">
+    <div class="menu-main">
+      <a href="index.html">O projeto</a>
+      <a href="espacos.html">Os espaços</a>
+      <a href="regiao.html">A região</a>
+    </div>
+    <div class="menu-side">
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </nav>
+</dialog>
+
+</body>
+</html>

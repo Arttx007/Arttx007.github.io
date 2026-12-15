@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+
+<html data-raiz="../../" lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#091625" name="theme-color"/>
+<link href="../../vendor/lenis.css" rel="stylesheet"/>
+<script data-cfasync="false" data-no-defer="1" data-no-optimize="1">(()=>{const r=document.documentElement,a=document.querySelector('.abertura'),f=a&&a.getAnimations&&a.getAnimations().find(x=>x.animationName==='ab-fim');r.classList.add('js');if(a&&(!f||f.currentTime>2600))r.classList.add('an-tarde')})()</script>
+<script data-cfasync="false" data-no-defer="1" data-no-optimize="1">(()=>{const h=document.head,b=document.body,c=document.currentScript;if(!b||!c||h.contains(c))return;
+const t=b.querySelector('title');if(t&&t.textContent.trim())document.title=t.textContent.trim();
+b.querySelectorAll('meta[name]:not([name=viewport]):not([name=theme-color]),meta[property]').forEach(m=>{const n=m.getAttribute('name'),p=m.getAttribute('property'),s=n?'meta[name="'+n+'"]':'meta[property="'+p+'"]';if(!h.querySelector(s))h.appendChild(m)});
+if(!h.querySelector('link[rel~=icon]'))b.querySelectorAll('link[rel~=icon],link[rel=apple-touch-icon]').forEach(l=>h.appendChild(l))})()</script>
+<title>Comprei pela internet e me arrependi. Posso devolver? · Kruse Advogados</title>
+<meta content="O que diz a lei sobre o direito de arrependimento em compras feitas fora da loja." name="description"/>
+<link href="../../site.css" rel="stylesheet"/><script>(function(){var d=document.documentElement;
+try{if(sessionStorage.getItem('kt')){sessionStorage.removeItem('kt');d.classList.add('t-entra');setTimeout(function(){d.classList.remove('t-entra')},1900)}}catch(e){}
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+addEventListener('pageshow',function(e){if(e.persisted)d.classList.remove('t-sai','t-entra')});
+document.addEventListener('click',function(e){if(rm||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;
+var a=e.target.closest('a[href]');if(!a||a.target)return;var u=new URL(a.href,location.href);
+if(u.origin!==location.origin||(u.pathname===location.pathname&&u.search===location.search))return;
+e.preventDefault();try{sessionStorage.setItem('kt','1')}catch(x){}d.classList.add('t-sai');setTimeout(function(){location.href=a.href},800)})})();</script></head>
+<body><div class="selo-artm">Projeto da Artm · não é o site oficial</div><div aria-hidden="true" class="trans"><i></i><i></i><svg viewbox="0 0 768 896"><path d="M221.7,296.7 286.2,296.7 286.2,395.7Z M286.2,395.7 388.2,296.7 461.4,296.7 286.2,466.7 286.2,599.3 221.7,599.3Z"></path><path d="M286.2,431.0 341.2,413.3 532.8,599.3 459.6,599.3Z"></path><path d="M384,0 768,224 768,672 384,896 0,672 0,224Z M384,76 66,260 66,636 384,820 702,636 702,260Z"></path></svg></div>
+<div id="an"><script data-cfasync="false" data-no-defer="1" data-no-optimize="1">(()=>{const a=document.getElementById('an');document.body.classList.add('an-corpo');for(let e=a.parentElement;e&&e!==document.body;e=e.parentElement)e.classList.add('an-pai');const t=()=>document.querySelectorAll('header,footer,aside,#masthead,#colophon,.site-header,.site-footer,.elementor-location-header,.elementor-location-footer,.page-header,.entry-header,.entry-title,.page-title,.wp-block-post-title,.comments-area,#comments,#secondary,.sidebar,.widget-area,.post-navigation,.ast-single-related-posts-container,.ast-related-posts-wrapper,.ast-author-box,.ast-author-details,.ast-breadcrumbs-wrapper,.ast-single-entry-banner,.ast-single-post-featured-section,.post-thumb-img-content,.entry-meta').forEach(e=>{if(!a.contains(e)&&!e.contains(a))e.classList.add('an-oculto')});t();document.addEventListener('DOMContentLoaded',t)})()</script>
+
+<script data-cfasync="false" data-no-defer="1" data-no-optimize="1">
+(() => {
+  const ab = document.querySelector('.abertura'), root = document.documentElement;
+  let solta;
+  window.__anAbertura = new Promise(r => { solta = r; });
+  if (!ab) return solta();
+  if (root.classList.contains('an-tarde')) { solta(); setTimeout(() => ab.remove(), 4800); return; }
+  const fim = ab.getAnimations ? ab.getAnimations().find(x => x.animationName === 'ab-fim') : null;
+  const t0 = performance.now() - (fim ? +fim.currentTime || 0 : 0);
+  ab.classList.add('an-ctrl');
+  const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const barra = ab.querySelector('.ab-linha i'), num = ab.querySelector('.ab-n');
+  const teclas = [' ', 'PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', 'Home', 'End'];
+  const trava = e => { if (e.type !== 'keydown' || teclas.includes(e.key)) e.preventDefault(); };
+  const eventos = ['wheel', 'touchmove', 'keydown'];
+  eventos.forEach(t => addEventListener(t, trava, { passive: false }));
+  const espera = [new Promise(r => setTimeout(r, reduz ? 500 : 1700))];
+  if (document.fonts) espera.push(document.fonts.ready);
+  espera.push(new Promise(r => {
+    const confere = () => {
+      const v = document.querySelector('.hero-video');
+      if (v && v.readyState < 3) {
+        v.addEventListener('canplaythrough', r, { once: true });
+        v.addEventListener('loadeddata', () => setTimeout(r, 400), { once: true });
+        v.addEventListener('error', r, { once: true });
+      } else if (document.readyState === 'complete') r();
+      else addEventListener('load', r, { once: true });
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', confere, { once: true });
+    else confere();
+  }));
+  let pronto = false, p = fim ? .88 * (1 - Math.exp(-(performance.now() - t0) / 1100)) : 0;
+  Promise.race([Promise.all(espera), new Promise(r => setTimeout(r, 4500))]).then(() => { pronto = true; });
+  const sair = () => {
+    eventos.forEach(t => removeEventListener(t, trava, { passive: false }));
+    ab.classList.add('ab-sai');
+    setTimeout(solta, reduz ? 0 : 420);
+    setTimeout(() => ab.remove(), reduz ? 200 : 1500);
+  };
+  const quadro = agora => {
+    const alvo = pronto ? 1 : .88 * (1 - Math.exp(-(agora - t0) / 1100));
+    p += (alvo - p) * (pronto ? .16 : .08);
+    if (pronto && p > .995) p = 1;
+    barra.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    num.textContent = Math.round(p * 100);
+    if (p === 1) { setTimeout(sair, 160); return; }
+    requestAnimationFrame(quadro);
+  };
+  requestAnimationFrame(quadro);
+})();
+</script>
+<a class="salto" href="../../#conteudo">Pular para o conteúdo</a>
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0"><defs>
+<lineargradient id="ouro" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#4a7a8d"></stop><stop offset=".42" stop-color="#c7dee7"></stop><stop offset=".6" stop-color="#8fb5c4"></stop><stop offset="1" stop-color="#3e6a7c"></stop></lineargradient>
+<symbol id="lk-p" viewbox="0 0 1474.6 534.7"><path d="M621.12,0.00 669.53,0.00 785.72,154.92 812.35,154.92 812.35,174.28 773.02,174.28 656.83,19.36 621.12,19.36ZM621.12,38.73 642.91,38.73 642.91,154.92 737.31,154.92 737.31,174.28 630.80,174.28 621.12,164.60ZM764.74,0.00 823.80,0.00 853.50,29.71 853.50,193.65 737.31,271.11 650.17,213.01 630.80,193.65 660.40,193.65 737.31,244.93 831.72,181.99 831.72,38.73 812.35,19.36 764.74,19.36Z" style="fill:var(--mono,currentColor)"></path><path d="M0.00,438.66L30.33,374.66L35.81,374.66L66.14,438.66L60.47,438.66L51.16,418.94L14.70,418.94L5.40,438.66ZM16.74,414.38L49.21,414.38L33.30,380.06L32.74,380.06ZM88.45,438.66L88.45,374.66L93.38,374.66L138.96,430.10L139.33,430.10L139.33,374.66L144.26,374.66L144.26,438.66L139.52,438.66L93.75,382.94L93.38,382.94L93.38,438.66ZM202.75,439.41Q195.03,439.41 189.64,438.71Q184.24,438.01 180.71,436.15Q177.17,434.29 175.31,430.62Q173.45,426.94 172.66,421.13Q171.87,415.31 171.87,406.66Q171.87,397.92 172.71,392.10Q173.54,386.29 175.50,382.66Q177.45,379.03 180.94,377.13Q184.43,375.22 189.78,374.57Q195.13,373.92 202.75,373.92Q206.38,373.92 210.57,374.15Q214.75,374.38 218.71,374.80Q222.66,375.22 225.54,375.69L225.54,379.96Q222.20,379.50 218.61,379.17Q215.03,378.85 211.87,378.66Q208.71,378.48 206.47,378.48Q199.22,378.48 194.10,378.76Q188.99,379.03 185.68,380.29Q182.38,381.55 180.47,384.52Q178.57,387.50 177.82,392.85Q177.08,398.20 177.08,406.66Q177.08,414.20 177.54,419.27Q178.01,424.34 179.50,427.45Q180.99,430.57 183.82,432.15Q186.66,433.73 191.31,434.34Q195.96,434.94 202.85,434.94Q205.27,434.94 208.61,434.76Q211.96,434.57 215.31,434.34Q218.66,434.10 220.89,433.92L220.89,410.01L200.80,410.01L200.80,405.55L225.92,405.55L225.92,437.73Q222.38,438.20 218.24,438.62Q214.10,439.03 210.06,439.22Q206.01,439.41 202.75,439.41ZM255.11,438.66L255.11,374.66L301.99,374.66L301.99,379.22L260.22,379.22L260.22,404.06L296.87,404.06L296.87,408.62L260.22,408.62L260.22,434.10L301.99,434.10L301.99,438.66ZM326.72,438.66L326.72,374.66L331.83,374.66L331.83,434.01L369.23,434.01L369.23,438.66ZM402.51,438.66L402.51,413.08L374.51,374.66L380.37,374.66L404.74,408.24L405.49,408.24L429.95,374.66L435.81,374.66L407.63,413.08L407.63,438.66ZM456.45,438.66L456.45,374.66L461.38,374.66L506.96,430.10L507.33,430.10L507.33,374.66L512.26,374.66L512.26,438.66L507.52,438.66L461.75,382.94L461.38,382.94L461.38,438.66ZM542.57,438.66L542.57,374.66L547.50,374.66L593.08,430.10L593.45,430.10L593.45,374.66L598.38,374.66L598.38,438.66L593.64,438.66L547.87,382.94L547.50,382.94L547.50,438.66ZM620.69,438.66L651.01,374.66L656.50,374.66L686.83,438.66L681.15,438.66L671.85,418.94L635.39,418.94L626.08,438.66ZM637.43,414.38L669.90,414.38L653.99,380.06L653.43,380.06ZM738.98,438.66L738.98,374.66L743.91,374.66L789.49,430.10L789.86,430.10L789.86,374.66L794.79,374.66L794.79,438.66L790.05,438.66L744.28,382.94L743.91,382.94L743.91,438.66ZM817.10,438.66L847.42,374.66L852.91,374.66L883.24,438.66L877.56,438.66L868.26,418.94L831.80,418.94L822.49,438.66ZM833.84,414.38L866.31,414.38L850.40,380.06L849.84,380.06ZM929.08,439.41Q925.08,439.41 920.43,439.27Q915.78,439.13 911.31,438.85Q906.85,438.57 903.31,438.20L903.31,433.64Q907.03,433.92 911.54,434.20Q916.06,434.48 920.33,434.66Q924.61,434.85 927.68,434.85Q932.99,434.85 936.24,434.62Q939.50,434.38 942.29,433.45Q944.71,432.62 945.92,430.76Q947.13,428.90 947.54,426.43Q947.96,423.96 947.96,421.36Q947.96,417.64 947.73,415.36Q947.50,413.08 946.38,411.87Q945.27,410.66 942.75,410.06Q940.24,409.45 935.68,408.99L916.15,407.22Q910.75,406.76 907.68,405.50Q904.61,404.24 903.22,402.24Q901.82,400.24 901.45,397.45Q901.08,394.66 901.08,391.13Q901.08,385.08 902.75,381.64Q904.43,378.20 907.68,376.52Q910.94,374.85 915.78,374.38Q920.61,373.92 926.94,373.92Q930.94,373.92 935.17,374.06Q939.40,374.20 943.13,374.52Q946.85,374.85 949.36,375.22L949.36,379.59Q946.38,379.22 942.52,378.99Q938.66,378.76 934.71,378.62Q930.75,378.48 927.31,378.48Q921.08,378.48 917.22,378.85Q913.36,379.22 910.75,380.43Q907.96,381.83 907.08,384.62Q906.20,387.41 906.20,391.13Q906.20,395.13 906.85,397.45Q907.50,399.78 909.68,400.85Q911.87,401.92 916.43,402.38L935.50,403.96Q939.96,404.34 943.31,404.90Q946.66,405.45 948.85,406.85Q951.03,408.24 952.06,411.31Q952.52,412.62 952.75,414.06Q952.99,415.50 953.08,417.22Q953.17,418.94 953.17,420.99Q953.17,426.85 951.82,430.48Q950.47,434.10 948.10,436.01Q945.73,437.92 942.71,438.62Q939.68,439.31 936.20,439.36Q932.71,439.41 929.08,439.41ZM1006.73,439.41Q999.20,439.41 994.04,438.76Q988.87,438.10 985.62,436.29Q982.36,434.48 980.55,430.85Q978.73,427.22 978.08,421.31Q977.43,415.41 977.43,406.66Q977.43,398.01 978.08,392.10Q978.73,386.20 980.55,382.62Q982.36,379.03 985.57,377.13Q988.78,375.22 993.99,374.57Q999.20,373.92 1006.73,373.92Q1009.62,373.92 1012.73,374.06Q1015.85,374.20 1018.78,374.48Q1021.71,374.76 1023.85,375.13L1023.85,379.41Q1021.53,379.13 1018.83,378.90Q1016.13,378.66 1013.39,378.57Q1010.64,378.48 1008.22,378.48Q1001.25,378.48 996.60,378.94Q991.94,379.41 989.15,380.85Q986.36,382.29 984.92,385.36Q983.48,388.43 983.06,393.59Q982.64,398.76 982.64,406.66Q982.64,414.57 983.06,419.73Q983.48,424.90 984.92,427.96Q986.36,431.03 989.15,432.48Q991.94,433.92 996.60,434.38Q1001.25,434.85 1008.22,434.85Q1012.04,434.85 1016.50,434.57Q1020.97,434.29 1024.32,433.92L1024.32,438.38Q1022.08,438.66 1018.97,438.90Q1015.85,439.13 1012.69,439.27Q1009.53,439.41 1006.73,439.41ZM1049.79,438.66L1049.79,374.66L1054.90,374.66L1054.90,438.66ZM1085.12,438.66L1085.12,374.66L1091.53,374.66L1122.14,431.50L1122.60,431.50L1153.12,374.66L1159.63,374.66L1159.63,438.66L1154.51,438.66L1154.51,383.13L1154.14,383.13L1124.28,438.66L1120.28,438.66L1090.42,383.13L1090.05,383.13L1090.05,438.66ZM1190.03,438.66L1190.03,374.66L1236.91,374.66L1236.91,379.22L1195.14,379.22L1195.14,404.06L1231.80,404.06L1231.80,408.62L1195.14,408.62L1195.14,434.10L1236.91,434.10L1236.91,438.66ZM1261.64,438.66L1261.64,374.66L1266.57,374.66L1312.15,430.10L1312.52,430.10L1312.52,374.66L1317.45,374.66L1317.45,438.66L1312.71,438.66L1266.94,382.94L1266.57,382.94L1266.57,438.66ZM1364.87,438.66L1364.87,379.31L1340.04,379.31L1340.04,374.66L1394.92,374.66L1394.92,379.31L1369.99,379.31L1369.99,438.66ZM1444.76,439.41Q1436.30,439.41 1430.76,438.76Q1425.23,438.10 1422.02,436.20Q1418.81,434.29 1417.27,430.66Q1415.74,427.03 1415.32,421.17Q1414.90,415.31 1414.90,406.66Q1414.90,398.01 1415.32,392.15Q1415.74,386.29 1417.27,382.66Q1418.81,379.03 1422.02,377.13Q1425.23,375.22 1430.76,374.57Q1436.30,373.92 1444.76,373.92Q1453.32,373.92 1458.86,374.57Q1464.39,375.22 1467.60,377.13Q1470.81,379.03 1472.30,382.66Q1473.79,386.29 1474.20,392.15Q1474.62,398.01 1474.62,406.66Q1474.62,415.31 1474.20,421.17Q1473.79,427.03 1472.30,430.66Q1470.81,434.29 1467.60,436.20Q1464.39,438.10 1458.86,438.76Q1453.32,439.41 1444.76,439.41ZM1444.76,434.85Q1451.74,434.85 1456.25,434.57Q1460.76,434.29 1463.46,432.94Q1466.16,431.59 1467.46,428.62Q1468.76,425.64 1469.13,420.34Q1469.51,415.03 1469.51,406.66Q1469.51,398.29 1469.13,392.99Q1468.76,387.69 1467.46,384.71Q1466.16,381.73 1463.46,380.38Q1460.76,379.03 1456.25,378.76Q1451.74,378.48 1444.76,378.48Q1437.88,378.48 1433.37,378.76Q1428.86,379.03 1426.16,380.38Q1423.46,381.73 1422.16,384.71Q1420.86,387.69 1420.48,392.99Q1420.11,398.29 1420.11,406.66Q1420.11,415.03 1420.48,420.34Q1420.86,425.64 1422.16,428.62Q1423.46,431.59 1426.16,432.94Q1428.86,434.29 1433.37,434.57Q1437.88,434.85 1444.76,434.85ZM587.70,534.66 578.22,502.66 572.74,502.66 567.12,521.61 565.84,525.96 563.26,534.66 567.79,534.66 570.37,525.96 580.59,525.96 583.17,534.66ZM575.48,508.72 579.30,521.61 571.66,521.61ZM604.26,534.66 624.36,534.66 631.14,527.88 631.14,509.44 624.36,502.66 604.26,502.66ZM622.56,507.01 626.79,511.24 626.79,526.08 622.56,530.31 608.61,530.31 608.61,507.01ZM671.12,502.66 666.61,502.66 659.41,528.24 652.21,502.66 647.69,502.66 656.70,534.66 662.12,534.66ZM687.68,509.44 687.68,527.88 694.46,534.66 710.98,534.66 717.76,527.88 717.76,509.44 710.98,502.66 694.46,502.66ZM709.18,507.01 713.41,511.24 713.41,526.08 709.18,530.31 696.26,530.31 692.03,526.08 692.03,511.24 696.26,507.01ZM737.51,509.44 737.51,527.88 744.29,534.66 763.11,534.66 763.11,530.31 746.09,530.31 741.86,526.08 741.86,511.24 746.09,507.01 763.11,507.01 763.11,502.66 744.29,502.66ZM804.11,534.66 794.63,502.66 789.15,502.66 783.53,521.61 782.24,525.96 779.66,534.66 784.20,534.66 786.78,525.96 797.00,525.96 799.58,534.66ZM791.89,508.72 795.71,521.61 788.07,521.61ZM820.66,509.44 820.66,527.88 827.44,534.66 846.26,534.66 846.26,530.31 829.25,530.31 825.01,526.08 825.01,511.24 829.25,507.01 846.26,507.01 846.26,502.66 827.44,502.66ZM870.37,502.66 866.02,502.66 866.02,534.66 870.37,534.66ZM911.37,534.66 901.89,502.66 896.40,502.66 890.79,521.61 889.50,525.96 886.92,534.66 891.46,534.66 894.04,525.96 904.25,525.96 906.83,534.66ZM899.14,508.72 902.96,521.61 895.32,521.61Z" fill-rule="evenodd" style="fill:var(--txt,currentColor)"></path></symbol>
+<symbol id="sim-p" viewbox="0 0 768 896"><path d="M0,0 160,0 544,512 632,512 632,576 502,576 118,64 0,64ZM0,128 72,128 72,512 384,512 384,576 32,576 0,544ZM474.65,0 669.82,0 768,98.18 768,640 384,896 96,704 32,640 129.8,640 384,809.47 696,601.47 696,128 632,64 474.65,64Z" style="fill:var(--mono,currentColor)"></path></symbol>
+<symbol id="lk-h" viewbox="0 0 1715.3 160.0"><path d="M0.00,0.00 28.57,0.00 97.14,91.43 112.86,91.43 112.86,102.86 89.64,102.86 21.07,11.43 0.00,11.43ZM0.00,22.86 12.86,22.86 12.86,91.43 68.57,91.43 68.57,102.86 5.71,102.86 0.00,97.14ZM84.76,0.00 119.61,0.00 137.14,17.53 137.14,114.29 68.57,160.00 17.14,125.71 5.71,114.29 23.18,114.29 68.57,144.55 124.29,107.40 124.29,22.86 112.86,11.43 84.76,11.43Z" style="fill:var(--mono,currentColor)"></path><path d="M240.70,64.00L271.02,0.00L276.51,0.00L306.84,64.00L301.16,64.00L291.86,44.28L255.39,44.28L246.09,64.00ZM257.44,39.72L289.91,39.72L274.00,5.40L273.44,5.40ZM329.14,64.00L329.14,0.00L334.07,0.00L379.66,55.44L380.03,55.44L380.03,0.00L384.96,0.00L384.96,64.00L380.21,64.00L334.45,8.28L334.07,8.28L334.07,64.00ZM443.45,64.74Q435.73,64.74 430.33,64.05Q424.94,63.35 421.40,61.49Q417.87,59.63 416.01,55.95Q414.15,52.28 413.36,46.47Q412.57,40.65 412.57,32.00Q412.57,23.26 413.40,17.44Q414.24,11.63 416.19,8.00Q418.15,4.37 421.64,2.47Q425.12,0.56 430.47,-0.09Q435.82,-0.74 443.45,-0.74Q447.08,-0.74 451.26,-0.51Q455.45,-0.28 459.40,0.14Q463.36,0.56 466.24,1.02L466.24,5.30Q462.89,4.84 459.31,4.51Q455.73,4.19 452.57,4.00Q449.40,3.81 447.17,3.81Q439.92,3.81 434.80,4.09Q429.68,4.37 426.38,5.63Q423.08,6.88 421.17,9.86Q419.26,12.84 418.52,18.19Q417.78,23.53 417.78,32.00Q417.78,39.53 418.24,44.60Q418.71,49.67 420.19,52.79Q421.68,55.91 424.52,57.49Q427.36,59.07 432.01,59.67Q436.66,60.28 443.54,60.28Q445.96,60.28 449.31,60.09Q452.66,59.91 456.01,59.67Q459.36,59.44 461.59,59.26L461.59,35.35L441.50,35.35L441.50,30.88L466.61,30.88L466.61,63.07Q463.08,63.53 458.94,63.95Q454.80,64.37 450.75,64.56Q446.71,64.74 443.45,64.74ZM495.80,64.00L495.80,0.00L542.69,0.00L542.69,4.56L500.92,4.56L500.92,29.40L537.57,29.40L537.57,33.95L500.92,33.95L500.92,59.44L542.69,59.44L542.69,64.00ZM567.41,64.00L567.41,0.00L572.53,0.00L572.53,59.35L609.92,59.35L609.92,64.00ZM643.21,64.00L643.21,38.42L615.21,0.00L621.07,0.00L645.44,33.58L646.19,33.58L670.65,0.00L676.51,0.00L648.32,38.42L648.32,64.00ZM697.14,64.00L697.14,0.00L702.07,0.00L747.66,55.44L748.03,55.44L748.03,0.00L752.96,0.00L752.96,64.00L748.21,64.00L702.45,8.28L702.07,8.28L702.07,64.00ZM783.26,64.00L783.26,0.00L788.19,0.00L833.78,55.44L834.15,55.44L834.15,0.00L839.08,0.00L839.08,64.00L834.33,64.00L788.57,8.28L788.19,8.28L788.19,64.00ZM861.39,64.00L891.71,0.00L897.20,0.00L927.52,64.00L921.85,64.00L912.55,44.28L876.08,44.28L866.78,64.00ZM878.13,39.72L910.59,39.72L894.69,5.40L894.13,5.40ZM979.67,64.00L979.67,0.00L984.60,0.00L1030.19,55.44L1030.56,55.44L1030.56,0.00L1035.49,0.00L1035.49,64.00L1030.74,64.00L984.98,8.28L984.60,8.28L984.60,64.00ZM1057.79,64.00L1088.12,0.00L1093.61,0.00L1123.93,64.00L1118.26,64.00L1108.96,44.28L1072.49,44.28L1063.19,64.00ZM1074.54,39.72L1107.00,39.72L1091.10,5.40L1090.54,5.40ZM1169.78,64.74Q1165.78,64.74 1161.12,64.60Q1156.47,64.47 1152.01,64.19Q1147.54,63.91 1144.01,63.53L1144.01,58.98Q1147.73,59.26 1152.24,59.53Q1156.75,59.81 1161.03,60.00Q1165.31,60.19 1168.38,60.19Q1173.68,60.19 1176.94,59.95Q1180.19,59.72 1182.99,58.79Q1185.40,57.95 1186.61,56.09Q1187.82,54.23 1188.24,51.77Q1188.66,49.30 1188.66,46.70Q1188.66,42.98 1188.43,40.70Q1188.19,38.42 1187.08,37.21Q1185.96,36.00 1183.45,35.40Q1180.94,34.79 1176.38,34.33L1156.85,32.56Q1151.45,32.09 1148.38,30.84Q1145.31,29.58 1143.92,27.58Q1142.52,25.58 1142.15,22.79Q1141.78,20.00 1141.78,16.47Q1141.78,10.42 1143.45,6.98Q1145.12,3.53 1148.38,1.86Q1151.64,0.19 1156.47,-0.28Q1161.31,-0.74 1167.64,-0.74Q1171.64,-0.74 1175.87,-0.60Q1180.10,-0.47 1183.82,-0.14Q1187.54,0.19 1190.06,0.56L1190.06,4.93Q1187.08,4.56 1183.22,4.33Q1179.36,4.09 1175.40,3.95Q1171.45,3.81 1168.01,3.81Q1161.78,3.81 1157.92,4.19Q1154.06,4.56 1151.45,5.77Q1148.66,7.16 1147.78,9.95Q1146.89,12.74 1146.89,16.47Q1146.89,20.47 1147.54,22.79Q1148.19,25.12 1150.38,26.19Q1152.57,27.26 1157.12,27.72L1176.19,29.30Q1180.66,29.67 1184.01,30.23Q1187.36,30.79 1189.54,32.19Q1191.73,33.58 1192.75,36.65Q1193.22,37.95 1193.45,39.40Q1193.68,40.84 1193.78,42.56Q1193.87,44.28 1193.87,46.33Q1193.87,52.19 1192.52,55.81Q1191.17,59.44 1188.80,61.35Q1186.43,63.26 1183.40,63.95Q1180.38,64.65 1176.89,64.70Q1173.40,64.74 1169.78,64.74ZM1247.43,64.74Q1239.90,64.74 1234.73,64.09Q1229.57,63.44 1226.32,61.63Q1223.06,59.81 1221.25,56.19Q1219.43,52.56 1218.78,46.65Q1218.13,40.74 1218.13,32.00Q1218.13,23.35 1218.78,17.44Q1219.43,11.53 1221.25,7.95Q1223.06,4.37 1226.27,2.47Q1229.48,0.56 1234.69,-0.09Q1239.90,-0.74 1247.43,-0.74Q1250.32,-0.74 1253.43,-0.60Q1256.55,-0.47 1259.48,-0.19Q1262.41,0.09 1264.55,0.47L1264.55,4.74Q1262.22,4.47 1259.52,4.23Q1256.83,4.00 1254.08,3.91Q1251.34,3.81 1248.92,3.81Q1241.94,3.81 1237.29,4.28Q1232.64,4.74 1229.85,6.19Q1227.06,7.63 1225.62,10.70Q1224.18,13.77 1223.76,18.93Q1223.34,24.09 1223.34,32.00Q1223.34,39.91 1223.76,45.07Q1224.18,50.23 1225.62,53.30Q1227.06,56.37 1229.85,57.81Q1232.64,59.26 1237.29,59.72Q1241.94,60.19 1248.92,60.19Q1252.73,60.19 1257.20,59.91Q1261.66,59.63 1265.01,59.26L1265.01,63.72Q1262.78,64.00 1259.66,64.23Q1256.55,64.47 1253.39,64.60Q1250.22,64.74 1247.43,64.74ZM1290.48,64.00L1290.48,0.00L1295.60,0.00L1295.60,64.00ZM1325.81,64.00L1325.81,0.00L1332.23,0.00L1362.84,56.84L1363.30,56.84L1393.81,0.00L1400.32,0.00L1400.32,64.00L1395.21,64.00L1395.21,8.47L1394.84,8.47L1364.98,64.00L1360.98,64.00L1331.12,8.47L1330.74,8.47L1330.74,64.00ZM1430.72,64.00L1430.72,0.00L1477.61,0.00L1477.61,4.56L1435.84,4.56L1435.84,29.40L1472.49,29.40L1472.49,33.95L1435.84,33.95L1435.84,59.44L1477.61,59.44L1477.61,64.00ZM1502.33,64.00L1502.33,0.00L1507.26,0.00L1552.85,55.44L1553.22,55.44L1553.22,0.00L1558.15,0.00L1558.15,64.00L1553.40,64.00L1507.64,8.28L1507.26,8.28L1507.26,64.00ZM1605.57,64.00L1605.57,4.65L1580.73,4.65L1580.73,0.00L1635.62,0.00L1635.62,4.65L1610.69,4.65L1610.69,64.00ZM1685.46,64.74Q1676.99,64.74 1671.46,64.09Q1665.92,63.44 1662.72,61.53Q1659.51,59.63 1657.97,56.00Q1656.44,52.37 1656.02,46.51Q1655.60,40.65 1655.60,32.00Q1655.60,23.35 1656.02,17.49Q1656.44,11.63 1657.97,8.00Q1659.51,4.37 1662.72,2.47Q1665.92,0.56 1671.46,-0.09Q1676.99,-0.74 1685.46,-0.74Q1694.02,-0.74 1699.55,-0.09Q1705.09,0.56 1708.30,2.47Q1711.51,4.37 1712.99,8.00Q1714.48,11.63 1714.90,17.49Q1715.32,23.35 1715.32,32.00Q1715.32,40.65 1714.90,46.51Q1714.48,52.37 1712.99,56.00Q1711.51,59.63 1708.30,61.53Q1705.09,63.44 1699.55,64.09Q1694.02,64.74 1685.46,64.74ZM1685.46,60.19Q1692.44,60.19 1696.95,59.91Q1701.46,59.63 1704.16,58.28Q1706.86,56.93 1708.16,53.95Q1709.46,50.98 1709.83,45.67Q1710.20,40.37 1710.20,32.00Q1710.20,23.63 1709.83,18.33Q1709.46,13.02 1708.16,10.05Q1706.86,7.07 1704.16,5.72Q1701.46,4.37 1696.95,4.09Q1692.44,3.81 1685.46,3.81Q1678.58,3.81 1674.06,4.09Q1669.55,4.37 1666.86,5.72Q1664.16,7.07 1662.86,10.05Q1661.55,13.02 1661.18,18.33Q1660.81,23.63 1660.81,32.00Q1660.81,40.37 1661.18,45.67Q1661.55,50.98 1662.86,53.95Q1664.16,56.93 1666.86,58.28Q1669.55,59.63 1674.06,59.91Q1678.58,60.19 1685.46,60.19ZM265.14,160.00 255.66,128.00 250.18,128.00 244.57,146.95 243.28,151.29 240.70,160.00 245.23,160.00 247.81,151.29 258.03,151.29 260.61,160.00ZM252.92,134.05 256.74,146.95 249.10,146.95ZM281.70,160.00 301.80,160.00 308.58,153.22 308.58,134.78 301.80,128.00 281.70,128.00ZM300.00,132.35 304.23,136.58 304.23,151.42 300.00,155.65 286.05,155.65 286.05,132.35ZM348.56,128.00 344.05,128.00 336.85,153.57 329.65,128.00 325.13,128.00 334.14,160.00 339.56,160.00ZM365.12,134.78 365.12,153.22 371.90,160.00 388.42,160.00 395.20,153.22 395.20,134.78 388.42,128.00 371.90,128.00ZM386.62,132.35 390.85,136.58 390.85,151.42 386.62,155.65 373.70,155.65 369.47,151.42 369.47,136.58 373.70,132.35ZM414.95,134.78 414.95,153.22 421.73,160.00 440.55,160.00 440.55,155.65 423.53,155.65 419.30,151.42 419.30,136.58 423.53,132.35 440.55,132.35 440.55,128.00 421.73,128.00ZM481.55,160.00 472.07,128.00 466.59,128.00 460.97,146.95 459.68,151.29 457.11,160.00 461.64,160.00 464.22,151.29 474.44,151.29 477.02,160.00ZM469.33,134.05 473.15,146.95 465.51,146.95ZM498.11,134.78 498.11,153.22 504.88,160.00 523.71,160.00 523.71,155.65 506.69,155.65 502.45,151.42 502.45,136.58 506.69,132.35 523.71,132.35 523.71,128.00 504.88,128.00ZM547.81,128.00 543.46,128.00 543.46,160.00 547.81,160.00ZM588.81,160.00 579.33,128.00 573.84,128.00 568.23,146.95 566.94,151.29 564.36,160.00 568.90,160.00 571.48,151.29 581.69,151.29 584.27,160.00ZM576.58,134.05 580.40,146.95 572.77,146.95Z" fill-rule="evenodd" style="fill:var(--txt,currentColor)"></path></symbol>
+</defs></svg>
+<div aria-hidden="true" class="grao"></div>
+<header class="topo" id="topo">
+<div class="wrap topo-in">
+<a aria-label="Kruse Advogados Associados, página inicial" class="topo-logo" href="../../#inicio"><span aria-hidden="true" class="mt"><svg aria-hidden="true" class="mt-simb" focusable="false" style="color:#8fb5c4" viewbox="0 0 768 896"><path d="M384,24 730,224 730,672 384,872 38,672 38,224Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="30"></path><path d="M290,250V650M290,450 520,250M350,420 540,650" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="44"></path></svg><span class="mt-txt"><span class="mt-nome">Kruse</span><span class="mt-sub">Advogados</span></span></span></a>
+<nav aria-label="Principal" class="nav">
+<ul>
+<li class="nav-sub"><a aria-haspopup="true" data-int="" href="../../#atuacao">Atuação<svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></a><div class="nav-painel"><div class="nav-caixa"><p>Áreas de atuação</p><ul><li><a data-int="" href="../../#consumidor"><small>01</small><span>Consumidor</span></a></li><li><a data-int="" href="../../#energia-eletrica"><small>02</small><span>Energia elétrica</span></a></li><li><a data-int="" href="../../#loas"><small>03</small><span>LOAS</span></a></li><li><a data-int="" href="../../#loas-para-autistas"><small>04</small><span>LOAS para autistas</span></a></li><li><a data-int="" href="../../#direito-medico"><small>05</small><span>Direito médico</span></a></li><li><a data-int="" href="../../#plano-de-saude"><small>06</small><span>Plano de saúde</span></a></li><li><a data-int="" href="../../#seguros"><small>07</small><span>Seguros</span></a></li><li><a data-int="" href="../../#trabalhista"><small>08</small><span>Trabalhista</span></a></li></ul></div></div></li>
+<li><a data-int="" href="../../#sobre">O escritório</a></li><li><a data-int="" href="../../#depoimentos">Depoimentos</a></li><li><a data-int="" href="../../blog/">Blog</a></li><li><a data-int="" href="../../#duvidas">Dúvidas</a></li><li><a data-int="" href="#contato">Contato</a></li></ul>
+</nav>
+<a class="pill pill-ouro" data-mag="" href="#contato" rel="noopener"><span>Falar com o escritório</span><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+<button aria-controls="menu" aria-expanded="false" class="btn-menu" type="button"><span class="btn-menu-rot">Menu</span><i aria-hidden="true"></i></button>
+</div>
+</header>
+<div aria-hidden="true" class="menu" id="menu">
+<nav aria-label="Menu">
+<ol>
+<li class="menu-grupo"><details><summary style="--i:0"><span>Atuação<svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></span><small>01</small></summary><ul class="menu-areas"><li><a data-int="" href="../../#consumidor"><small>01</small>Consumidor</a></li><li><a data-int="" href="../../#energia-eletrica"><small>02</small>Energia elétrica</a></li><li><a data-int="" href="../../#loas"><small>03</small>LOAS</a></li><li><a data-int="" href="../../#loas-para-autistas"><small>04</small>LOAS para autistas</a></li><li><a data-int="" href="../../#direito-medico"><small>05</small>Direito médico</a></li><li><a data-int="" href="../../#plano-de-saude"><small>06</small>Plano de saúde</a></li><li><a data-int="" href="../../#seguros"><small>07</small>Seguros</a></li><li><a data-int="" href="../../#trabalhista"><small>08</small>Trabalhista</a></li></ul></details></li>
+<li><a data-int="" href="../../#sobre" style="--i:1">O escritório<small>02</small></a></li><li><a data-int="" href="../../#depoimentos" style="--i:1">Depoimentos<small>03</small></a></li><li><a data-int="" href="../../blog/" style="--i:1">Blog<small>04</small></a></li><li><a data-int="" href="../../#duvidas" style="--i:1">Dúvidas<small>05</small></a></li><li><a data-int="" href="#contato" style="--i:1">Contato<small>06</small></a></li></ol>
+</nav>
+<div class="menu-rod">
+<a class="pill pill-ouro" href="#contato" rel="noopener"><span>Falar com o escritório</span><svg aria-hidden="true" class="ic" fill="currentColor" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg></a>
+<p>(81) 99848-0046 · Rua Treze de Maio, 770, Recife</p>
+</div>
+</div>
+<main id="conteudo"><header class="art-hero" data-tema="noite"><div class="wrap">
+<ol class="migalhas"><li><a data-int="" href="../../#inicio">Início</a></li><li><a data-int="" href="../../blog/">Blog</a></li><li><a data-int="" href="../../blog/#Consumidor">Consumidor</a></li></ol>
+<p class="rotulo" data-r="">Consumidor</p>
+<h1 class="art-tit" data-split="">Comprei pela internet e me arrependi. Posso devolver?</h1>
+<div class="art-meta" data-r=""><span>Equipe Kruse Advogados</span><span>3 min de leitura</span></div>
+</div></header>
+<section class="art-corpo-wrap" data-tema="papel"><div class="wrap"><div class="art-grid">
+<aside class="art-lado"><h2>Neste artigo</h2><ol><li><a data-int="" href="#p1">Qual é o prazo?</a></li><li><a data-int="" href="#p2">Como pedir</a></li></ol></aside>
+<div><div class="art-corpo"><p>Em compras feitas pela internet, por telefone ou em outro canal fora do estabelecimento, o Código de Defesa do Consumidor garante o direito de arrependimento. Ele permite desistir da compra sem precisar explicar o motivo.</p><h2 id="p1">Qual é o prazo?</h2><p>Em regra, 7 dias, contados da assinatura do contrato ou do recebimento do produto. O que foi pago deve ser devolvido, e o frete de devolução costuma ficar por conta do fornecedor.</p><h2 id="p2">Como pedir</h2><ul><li>Faça o pedido por escrito, pelo canal oficial da loja, e guarde o protocolo.</li><li>Devolva o produto na embalagem, se possível, e guarde o comprovante de envio.</li><li>Acompanhe o estorno e guarde extrato ou fatura do cartão.</li></ul><p>Se a loja recusar sem justificativa, reúna os documentos e procure orientação.</p></div>
+<p class="art-aviso">Conteúdo informativo e geral. Não substitui a análise do seu caso por um advogado e não garante resultado.</p>
+<div class="art-partilha"><span>Compartilhar</span><button data-copiar="" data-int="" type="button">Copiar link</button></div>
+<a class="b-btn" data-int="" href="#contato" style="margin-top:34px">Conversar sobre o meu caso</a><br/>
+<a class="voltar" data-int="" href="../../blog/">← Todas as perguntas</a></div>
+</div></div></section>
+<section class="rel" data-tema="marfim"><div class="wrap"><p class="rotulo" data-r="">Continue lendo</p>
+<h2 class="tit" data-split="">Perguntas <em>relacionadas.</em></h2>
+<div class="grade"><article class="card-art" data-cat="Consumidor"><a href="../../blog/cobranca-indevida/"><span class="card-img"><span class="capa-arte"><svg aria-hidden="true" preserveaspectratio="xMidYMid meet" viewbox="0 0 768 896"><path d="M221.7,296.7 286.2,296.7 286.2,395.7Z M286.2,395.7 388.2,296.7 461.4,296.7 286.2,466.7 286.2,599.3 221.7,599.3Z"></path><path d="M286.2,431.0 341.2,413.3 532.8,599.3 459.6,599.3Z"></path><path d="M384,0 768,224 768,672 384,896 0,672 0,224Z M384,76 66,260 66,636 384,820 702,636 702,260Z"></path></svg></span></span><span class="card-txt"><span class="rotulo">Consumidor</span><h3>Cobrança que você não reconhece: o que fazer antes de pagar</h3><p>Cinco passos simples para organizar provas e pedir o cancelamento ou a devolução, sem cair em armadilha.</p><span class="card-pe"><span>3 min de leitura</span><span class="seta"><svg aria-hidden="true" class="ic" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path></svg></span></span></span></a></article><article class="card-art" data-cat="Consumidor"><a href="../../blog/produto-com-defeito/"><span class="card-img"><span class="capa-arte"><svg aria-hidden="true" preserveaspectratio="xMidYMid meet" viewbox="0 0 768 896"><path d="M221.7,296.7 286.2,296.7 286.2,395.7Z M286.2,395.7 388.2,296.7 461.4,296.7 286.2,466.7 286.2,599.3 221.7,599.3Z"></path><path d="M286.2,431.0 341.2,413.3 532.8,599.3 459.6,599.3Z"></path><path d="M384,0 768,224 768,672 384,896 0,672 0,224Z M384,76 66,260 66,636 384,820 702,636 702,260Z"></path></svg></span></span><span class="card-txt"><span class="rotulo">Consumidor</span><h3>O produto veio com defeito. Quais são meus direitos?</h3><p>Prazos e caminhos quando a loja não resolve o problema do produto.</p><span class="card-pe"><span>3 min de leitura</span><span class="seta"><svg aria-hidden="true" class="ic" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path></svg></span></span></span></a></article><article class="card-art" data-cat="Energia elétrica"><a href="../../blog/conta-de-luz/"><span class="card-img"><span class="capa-arte"><svg aria-hidden="true" preserveaspectratio="xMidYMid meet" viewbox="0 0 768 896"><path d="M221.7,296.7 286.2,296.7 286.2,395.7Z M286.2,395.7 388.2,296.7 461.4,296.7 286.2,466.7 286.2,599.3 221.7,599.3Z"></path><path d="M286.2,431.0 341.2,413.3 532.8,599.3 459.6,599.3Z"></path><path d="M384,0 768,224 768,672 384,896 0,672 0,224Z M384,76 66,260 66,636 384,820 702,636 702,260Z"></path></svg></span></span><span class="card-txt"><span class="rotulo">Energia elétrica</span><h3>Conta de luz muito acima do normal: como pedir a revisão</h3><p>O que reunir e a quem recorrer quando a fatura vem com valor fora do padrão.</p><span class="card-pe"><span>3 min de leitura</span><span class="seta"><svg aria-hidden="true" class="ic" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path></svg></span></span></span></a></article></div></div></section><section aria-hidden="true" class="sec premios-sec" data-tema="noite" id="reconhecimentos" style="display:none"><div class="wrap"><header class="cab"><p class="rotulo" data-r=""></p><h2 class="tit" data-split=""><em></em></h2><p class="lead" data-r=""></p></header><ul class="premios"><li class="premio" data-img=""><span class="premio-ano"></span><span class="premio-tit"></span><span class="premio-desc"></span><img class="premio-mini" decoding="async" height="933" loading="lazy" width="1400"/></li><li class="premio" data-img=""><span class="premio-ano"></span><span class="premio-tit"></span><span class="premio-desc"></span><img class="premio-mini" decoding="async" height="933" loading="lazy" width="1400"/></li><li class="premio" data-img=""><span class="premio-ano"></span><span class="premio-tit"></span><span class="premio-desc"></span><img class="premio-mini" decoding="async" height="933" loading="lazy" width="1400"/></li><li class="premio" data-img=""><span class="premio-ano"></span><span class="premio-tit"></span><span class="premio-desc"></span><img class="premio-mini" decoding="async" height="933" loading="lazy" width="1400"/></li><li class="premio" data-img=""><span class="premio-ano"></span><span class="premio-tit"></span><span class="premio-desc"></span><img class="premio-mini" decoding="async" height="933" loading="lazy" width="1400"/></li></ul></div><div aria-hidden="true" class="premio-flut"><img/></div></section><section aria-hidden="true" class="sec livro" data-tema="vinho" id="livro" style="display:none"><div class="wrap livro-grid"><a aria-label="Kruse Advogados" class="livro-capa" data-r="" href="../../#"><div class="livro-giro"><div aria-hidden="true" class="livro3d"><div class="face frente"><div class="pg pg-capa"><img class="foto" decoding="async" height="1414" loading="lazy" width="1000"/><div class="veu"></div><div class="moldura"></div><div class="capa-topo"><span></span><img/></div><div class="capa-tit"><p class="capa-rot"></p><p class="capa-h"><em></em></p><p class="capa-sub"></p></div><div class="capa-pe"><span></span><span></span></div></div></div><div class="face lombada"><span></span></div><div class="face folhas"></div><div class="face topo3d"></div><div class="face tras"></div></div></div><span class="livro-dica"></span></a><div class="livro-txt"><p class="rotulo" data-r=""></p><h2 class="tit" data-split=""><em></em></h2><p class="lead" data-r=""></p><a class="pill pill-ouro" data-r="" href="../../#"><span></span><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div></div></section><section class="sec contato" data-tema="noite" id="contato">
+<div class="wrap">
+<div class="contato-grid">
+<div>
+<p class="rotulo" data-r="">Contato</p>
+<h2 class="tit" data-split="">Fale com <em>o escritório.</em></h2>
+<p class="lead" data-r="">Escritório em Recife e atendimento 100% online.</p>
+<ul class="canais" data-r="">
+<li><a href="#contato" rel="noopener"><small>WhatsApp e telefone</small><span>(81) 99848-0046</span><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li>
+<li><a href="https://share.google/nAaCKxk1X20aWURcY" rel="noopener" target="_blank"><small>Escritório</small><span>Rua Treze de Maio, 770, Santo Amaro, Recife</span><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></li>
+</ul>
+<ul class="redes" data-r="">
+<li><a aria-label="Instagram" href="https://instagram.com/kruseadvogados" rel="noopener" target="_blank"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a></li>
+</ul>
+</div>
+<form class="form" data-r="" id="form" novalidate="">
+<h3>Envie sua mensagem</h3>
+<p class="form-sub">No site real, ela chega direto ao WhatsApp do escritório. Neste exemplo, nada é enviado.</p>
+<div class="campo">
+<label for="f-nome">Seu nome</label>
+<input aria-describedby="e-nome" autocomplete="name" id="f-nome" name="nome" placeholder="Como podemos te chamar?" required="" type="text"/>
+<span aria-live="polite" class="erro" id="e-nome"></span>
+</div>
+<div class="campo">
+<label for="f-assunto">Assunto</label>
+<select id="f-assunto" name="assunto"><option value="">Selecione um assunto</option><option>Consumidor</option><option>Energia elétrica</option><option>LOAS</option><option>LOAS para autistas</option><option>Direito médico</option><option>Plano de saúde</option><option>Seguros</option><option>Trabalhista</option><option>Outro assunto</option></select>
+</div>
+<fieldset class="campo">
+<legend>Atendimento</legend>
+<div class="opcoes">
+<label><input checked="" name="modo" type="radio" value="online"/><span>Online</span></label>
+</div>
+</fieldset>
+<div class="campo">
+<label for="f-msg">Mensagem <small>(opcional)</small></label>
+<textarea id="f-msg" name="msg" placeholder="Não é preciso detalhar o caso agora." rows="3"></textarea>
+</div>
+<button class="pill pill-ouro" type="submit"><span>Enviar pelo WhatsApp</span><svg aria-hidden="true" class="ic" fill="currentColor" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg></button>
+<p class="form-nota"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect height="11" rx="2" ry="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg> Suas informações são tratadas com sigilo.</p>
+</form>
+</div>
+<div class="mapa" data-r=""><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua+Treze+de+Maio,+770,+Santo+Amaro,+Recife+PE&amp;hl=pt-BR&amp;z=16&amp;output=embed" title="Mapa do escritório: Rua Treze de Maio, 770, Santo Amaro, Recife"></iframe></div>
+</div>
+</section><video aria-hidden="true" class="hero-video" hidden="" muted="" playsinline=""></video></main>
+<footer class="rodape" data-tema="onix">
+<div class="wrap">
+<div class="rodape-cta">
+<h2 class="tit" style="font-size:clamp(30px,3.6vw,58px);color:var(--fg);letter-spacing:-.028em;text-transform:none;font-family:var(--f-tit);font-weight:300;margin:0">Agende sua <em>consulta.</em></h2>
+<a class="pill pill-ouro" data-mag="" href="#contato" rel="noopener"><span>Agendar pelo WhatsApp</span><svg aria-hidden="true" class="ic" fill="currentColor" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg></a>
+</div>
+<div class="rodape-cols">
+<nav aria-label="Rodapé"><h2>Navegação</h2><ul><li><a data-int="" href="../../#atuacao">Áreas de atuação</a></li><li><a data-int="" href="../../#sobre">O escritório</a></li><li><a data-int="" href="../../blog/">Blog</a></li><li><a data-int="" href="../../#duvidas">Dúvidas</a></li></ul></nav>
+<div><h2>Contato</h2><ul><li><a class="rede" href="#contato"><span>(81) 99848-0046</span></a></li></ul><h2>Escritório</h2><ul><li>Rua Treze de Maio, 770<br/>Santo Amaro, Recife · PE · 50100-160</li></ul></div>
+<div><h2>Redes</h2><ul><li><a class="rede" href="https://instagram.com/kruseadvogados" rel="noopener" target="_blank"><span>Instagram</span></a></li></ul></div>
+</div>
+<div class="rodape-logo" data-r=""><svg aria-label="Kruse Advogados" class="logo-p" role="img" style="width:min(860px,88%);height:auto;max-height:none" viewbox="0 0 1474.6 534.7"><g fill="url(#ouro)" transform="translate(612 0) scale(.31 .31)"><path d="M221.7,296.7 286.2,296.7 286.2,395.7Z M286.2,395.7 388.2,296.7 461.4,296.7 286.2,466.7 286.2,599.3 221.7,599.3Z"></path><path d="M286.2,431.0 341.2,413.3 532.8,599.3 459.6,599.3Z"></path><path d="M384,0 768,224 768,672 384,896 0,672 0,224Z M384,76 66,260 66,636 384,820 702,636 702,260Z"></path></g><text fill="currentColor" font-family="Archivo" font-size="104" font-stretch="125%" font-weight="200" lengthadjust="spacing" style="fill:var(--txt,currentColor)" text-anchor="middle" textlength="1470" x="737" y="400">KRUSE ADVOGADOS</text><text fill="currentColor" font-family="Archivo" font-size="44" font-stretch="125%" font-weight="400" lengthadjust="spacing" style="fill:var(--txt,currentColor)" text-anchor="middle" textlength="520" x="737" y="500">ASSOCIADOS</text></svg></div>
+<div class="rodape-base"><p>Projeto feito pela Artm, ainda não entregue ao escritório. Não é o site oficial da Kruse Advogados. Nome, endereço, telefone e áreas vêm do site público do escritório; os demais textos são meus. Conteúdo informativo, sem promessa de resultado (Código de Ética da OAB). Nenhuma mensagem é enviada a partir desta página.<span hidden="" id="ano"></span></p></div>
+</div>
+</footer>
+<a aria-label="Fale pelo WhatsApp" class="wa-flut" href="#contato" rel="noopener"><svg aria-hidden="true" class="ic" fill="currentColor" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg></a>
+<dialog aria-label="Vídeo: Uma trajetória de dedicação, conquistas e propósito" class="video-modal" id="videoModal">
+<button aria-label="Fechar vídeo" class="video-fechar" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+<div class="video-frame"></div>
+</dialog>
+<script data-cfasync="false" data-no-defer="1" data-no-optimize="1">
+/* links locais */
+if (location.protocol === "file:") document.querySelectorAll("a[data-int]").forEach(a => {
+  const u = new URL(a.href), s = u.pathname.replace(/^\/+|\/+$/g, "");
+  a.href = (s === "" ? "index.html" : s === "blog" ? "blog.html" : s === "livro-ebook" ? "livro/index.html" : s === "politica-de-privacidade" ? "politica-de-privacidade.html" : "artigos/" + s + ".html") + u.hash;
+});
+</script>
+<script data-cfasync="false" data-no-defer="1" data-no-optimize="1" src="../../vendor/gsap.min.js"></script>
+<script data-cfasync="false" data-no-defer="1" data-no-optimize="1" src="../../vendor/ScrollTrigger.min.js"></script>
+<script data-cfasync="false" data-no-defer="1" data-no-optimize="1" src="../../vendor/SplitText.min.js"></script>
+<script data-cfasync="false" data-no-defer="1" data-no-optimize="1" src="../../vendor/lenis.min.js"></script>
+<script data-cfasync="false" data-no-defer="1" data-no-optimize="1">
+(() => {
+  const $ = (s, c = document) => (c || document).querySelector(s);
+  const $$ = (s, c = document) => [...(c || document).querySelectorAll(s)];
+  const root = document.documentElement;
+  const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fino = matchMedia('(pointer: fine)').matches;
+  const temGsap = !!window.gsap && !!window.ScrollTrigger;
+  const tarde = root.classList.contains('an-tarde'), anima = !reduz && !tarde, abertura = window.__anAbertura || Promise.resolve();
+
+  /* ----- sem bibliotecas ----- */
+  if (!temGsap) {
+    root.classList.remove('js');
+    return;
+  }
+  gsap.registerPlugin(ScrollTrigger, ...(window.SplitText ? [SplitText] : []));
+
+  /* ----- rolagem suave ----- */
+  let lenis = null;
+  if (!reduz && window.Lenis) {
+    lenis = new Lenis({ lerp: .09, wheelMultiplier: 1, touchMultiplier: 1.2 });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t * 1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+  const desvio = el => {
+    if (el.id === 'inicio') return 0;
+    if (!el.classList.contains('card-ancora')) return -10;
+    const c = getComputedStyle(el.nextElementSibling);
+    return -(c.position === 'sticky' ? parseFloat(c.top) : parseFloat(getComputedStyle(root).getPropertyValue('--topo')) + 16);
+  };
+  const irPara = (alvo, ja) => {
+    const el = typeof alvo === 'string' ? $(alvo) : alvo;
+    if (!el) return;
+    const d = desvio(el);
+    if (lenis) lenis.scrollTo(el, { offset: d, duration: 1.4, immediate: !!ja, force: !!ja });
+    else scrollTo({ top: el.getBoundingClientRect().top + scrollY + d, behavior: ja || reduz ? 'auto' : 'smooth' });
+  };
+  $$('.nav-sub').forEach(s => {
+    $$('.nav-painel a', s).forEach(a => a.addEventListener('click', () => { s.classList.add('fechado'); a.blur(); }));
+    s.addEventListener('mouseleave', () => s.classList.remove('fechado'));
+  });
+  addEventListener('keydown', e => { const f = document.activeElement; if (e.key === 'Escape' && f && f.closest('.nav-sub')) f.blur(); });
+  $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+    const id = a.getAttribute('href'); if (id.length < 2) return;
+    const el = document.getElementById(decodeURIComponent(id.slice(1))); if (!el) return;
+    e.preventDefault(); menu(false); irPara(el);
+    history.replaceState(null, '', id);
+  }));
+
+  /* ----- áreas ----- */
+  const mm = gsap.matchMedia();
+  mm.add('(min-width: 901px) and (prefers-reduced-motion: no-preference)', () => {
+    const cards = $$('.card');
+    cards.forEach((c, i) => {
+      if (i === cards.length - 1) return;
+      gsap.to(c, { scale: .92, '--escuro': .5, ease: 'none', transformOrigin: '50% 0%',
+        scrollTrigger: { trigger: cards[i + 1], start: 'top bottom', end: 'top 25%', scrub: true } });
+    });
+
+    /* método */
+    const pin = $('.h-pin'), ht = $('.h-trilho');
+    const dist = () => ht.scrollWidth - innerWidth;
+    if (ht) gsap.to(ht, { x: () => -dist(), ease: 'none',
+      scrollTrigger: { trigger: pin, start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true,
+        onUpdate: self => gsap.set('.h-progresso i', { scaleX: self.progress }) } });
+
+    /* foto da advogada */
+    gsap.fromTo('[data-revela]', { clipPath: 'inset(100% 0 0 0 round 28px)' }, { clipPath: 'inset(0% 0 0 0 round 28px)', duration: 1.6, ease: 'expo.inOut',
+      scrollTrigger: { trigger: '[data-revela]', start: 'top 80%', once: true } });
+    gsap.fromTo('[data-revela] img', { scale: 1.25 }, { scale: 1, ease: 'none',
+      scrollTrigger: { trigger: '.sobre', start: 'top bottom', end: 'bottom top', scrub: true } });
+
+    /* chamada */
+    gsap.to('.cta-midia', { clipPath: 'inset(0% 0% round 0px)', ease: 'none',
+      scrollTrigger: { trigger: '.cta', start: 'top 85%', end: 'top 10%', scrub: true } });
+    gsap.to('.cta-midia video', { scale: 1, ease: 'none',
+      scrollTrigger: { trigger: '.cta', start: 'top bottom', end: 'bottom top', scrub: true } });
+  });
+
+  /* ----- cores das seções ----- */
+  const TEMAS = {
+    noite: { '--bg': '#091625', '--fg': '#eef3f6', '--acc': '#8fb5c4', '--muted': 'rgba(238,243,246,0.72)', '--line': 'rgba(143,181,196,0.24)', claro: false },
+    vinho: { '--bg': '#0e2438', '--fg': '#eef3f6', '--acc': '#8fb5c4', '--muted': 'rgba(238,243,246,0.76)', '--line': 'rgba(143,181,196,0.3)', claro: false },
+    onix:  { '--bg': '#0b1118', '--fg': '#eef3f6', '--acc': '#8fb5c4', '--muted': 'rgba(238,243,246,0.66)', '--line': 'rgba(143,181,196,0.2)', claro: false },
+    marfim:{ '--bg': '#eef3f6', '--fg': '#0b1118', '--acc': '#0e2438', '--muted': 'rgba(70,56,58,0.9)', '--line': 'rgba(14,36,56,0.16)', claro: true },
+    papel: { '--bg': '#f8fafc', '--fg': '#0b1118', '--acc': '#0e2438', '--muted': 'rgba(70,56,58,0.9)', '--line': 'rgba(14,36,56,0.15)', claro: true },
+  };
+  let temaAtual = 'noite', trocaCores = null;
+  const fundos = [document.body, document.getElementById('an')].filter(Boolean);
+  const tema = (nome) => {
+    if (nome === temaAtual || !TEMAS[nome]) return;
+    temaAtual = nome;
+    const { claro, ...vars } = TEMAS[nome];
+    const aplica = () => {
+      for (const k in vars) root.style.setProperty(k, vars[k]);
+      root.classList.toggle('claro', claro);
+    };
+    if (trocaCores) trocaCores.kill();
+    gsap.to(fundos, { backgroundColor: vars['--bg'], duration: reduz ? 0 : .9, ease: 'power2.inOut', overwrite: true });
+    if (reduz) aplica(); else trocaCores = gsap.delayedCall(.4, aplica);
+    $('meta[name="theme-color"]').setAttribute('content', vars['--bg']);
+  };
+  $$('[data-tema]').forEach(sec => ScrollTrigger.create({
+    trigger: sec, start: 'top 55%', end: 'bottom 55%',
+    onEnter: () => tema(sec.dataset.tema), onEnterBack: () => tema(sec.dataset.tema),
+  }));
+
+  /* ----- topo ----- */
+  const topo = $('#topo'), flut = $('.wa-flut');
+  let ultimoY = 0, noContato = false, naCta = false;
+  const mostraFlut = () => flut.classList.toggle('on', ultimoY > innerHeight * .8 && !noContato && !naCta);
+  ScrollTrigger.create({ trigger: '#contato', start: 'top 80%', end: 'bottom top', onToggle: s => { noContato = s.isActive; mostraFlut(); } });
+  ScrollTrigger.create({ trigger: '#conversar', start: 'top 50%', end: 'bottom 50%', onToggle: s => { naCta = s.isActive; mostraFlut(); } });
+  ScrollTrigger.create({ start: 0, end: 'max', onUpdate: self => {
+    const y = self.scroll();
+    topo.classList.toggle('rolou', y > 40);
+    topo.classList.toggle('some', y > 300 && y > ultimoY && !document.body.classList.contains('menu-aberto'));
+    ultimoY = y;
+    mostraFlut();
+  }});
+
+  /* ----- menu ----- */
+  const btnMenu = $('.btn-menu'), painelMenu = $('#menu');
+  function menu(abrir) {
+    document.body.classList.toggle('menu-aberto', abrir);
+    btnMenu.setAttribute('aria-expanded', abrir);
+    $('.btn-menu-rot').textContent = abrir ? 'Fechar' : 'Menu';
+    painelMenu.setAttribute('aria-hidden', !abrir);
+    painelMenu.inert = !abrir;
+    if (lenis) abrir ? lenis.stop() : lenis.start();
+  }
+  painelMenu.inert = true;
+  btnMenu.addEventListener('click', () => menu(!document.body.classList.contains('menu-aberto')));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('menu-aberto')) { menu(false); btnMenu.focus(); } });
+
+  /* ----- vídeos ----- */
+  const heroVideo = $('.hero-video');
+  const tocar = v => { const p = v.play(); if (p) p.catch(() => {}); };
+  if (reduz) { heroVideo.removeAttribute('autoplay'); heroVideo.pause(); }
+  const ioV = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting && !reduz) tocar(v); else v.pause();
+  }), { threshold: .05 });
+  ioV.observe(heroVideo);
+  $$('video[data-auto]').forEach(v => ioV.observe(v));
+
+  /* ----- títulos em linhas ----- */
+  const splits = [];
+  const dividir = (el, opts) => window.SplitText ? SplitText.create(el, { type: 'lines', mask: 'lines', linesClass: 'linha', autoSplit: true, ...opts }) : null;
+
+  /* ----- abertura ----- */
+  const heroTl = gsap.timeline({ paused: true });
+  let heroIniciado = false;
+  const heroTit = $('[data-hero]');
+  if (window.SplitText && anima) {
+    dividir(heroTit, { onSplit: self => {
+      heroTl.clear();
+      heroTl.from(self.lines, { yPercent: 115, duration: 1.4, ease: 'expo.out', stagger: .12 }, 0)
+            .fromTo('[data-hero-base] > *', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 1.1, ease: 'power3.out', stagger: .1 }, .45)
+            .fromTo('.hero-video', { scale: 1.18 }, { scale: 1, duration: 2.4, ease: 'expo.out' }, 0);
+      if (heroIniciado) heroTl.progress(1);
+    }});
+  }
+  if (lenis && !tarde) { lenis.stop(); abertura.then(() => lenis.start()); }
+  abertura.then(() => { heroIniciado = true; heroTl.play(0); });
+
+  /* ----- hero ----- */
+  if (!reduz) {
+    gsap.timeline({ scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } })
+      .to('.hero-midia', { scale: .9, borderRadius: 32, ease: 'none' }, 0)
+      .to('.hero-conteudo', { y: -120, opacity: 0, ease: 'none' }, 0);
+  }
+
+  /* ----- títulos de seção ----- */
+  if (window.SplitText && anima) {
+    $$('[data-split]').forEach(el => dividir(el, { onSplit: self => gsap.from(self.lines, {
+      yPercent: 110, duration: 1.2, ease: 'expo.out', stagger: .1,
+      scrollTrigger: { trigger: el, start: 'top 85%', once: true } }) }));
+  }
+
+  /* ----- surgimentos ----- */
+  if (!reduz) {
+    ScrollTrigger.batch('[data-r]', { start: 'top 88%', once: true,
+      onEnter: els => gsap.to(els, { opacity: 1, y: 0, duration: 1.1, ease: 'power3.out', stagger: .08, overwrite: true }) });
+  } else gsap.set('[data-r]', { opacity: 1, y: 0 });
+
+  /* ----- manifesto ----- */
+  const man = $('[data-palavras]');
+  if (window.SplitText && !reduz) {
+    const palavras = () => SplitText.create(man, { type: 'words', aria: 'none', autoSplit: true, onSplit: self => gsap.fromTo(self.words, { opacity: .13 }, {
+      opacity: 1, ease: 'none', stagger: .08,
+      scrollTrigger: { trigger: man, start: 'top 80%', end: 'bottom 45%', scrub: true } }) });
+    if (scrollY > 0) palavras();
+    else { const vai = () => { removeEventListener('scroll', vai); palavras(); }; addEventListener('scroll', vai, { passive: true }); }
+  }
+
+  /* ----- números ----- */
+  const fmt = (v, dec) => dec ? v.toFixed(dec).replace('.', ',') : Math.round(v).toLocaleString('pt-BR');
+  if (!reduz) $$('[data-conta]').forEach(el => {
+    const alvo = +el.dataset.conta, dec = +(el.dataset.dec || 0), suf = el.dataset.suf || '', o = { v: 0 };
+    gsap.to(o, { v: alvo, duration: 1.8, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true },
+      onUpdate: () => { el.textContent = fmt(o.v, dec) + suf; } });
+  });
+
+  /* ----- letreiro ----- */
+  const trilho = $('.lt-trilho');
+  if (trilho && !reduz) {
+    const lt = gsap.to(trilho, { xPercent: -50, duration: 46, ease: 'none', repeat: -1 });
+    let dir = 1;
+    ScrollTrigger.create({ trigger: '.letreiro', start: 'top bottom', end: 'bottom top', onUpdate: self => {
+      dir = self.direction;
+      const v = Math.min(Math.abs(self.getVelocity()) / 220, 7);
+      gsap.to(lt, { timeScale: dir * (1 + v), duration: .25, overwrite: true });
+      gsap.to(lt, { timeScale: dir, duration: 1.4, delay: .25, ease: 'power2.out' });
+    }});
+  }
+
+  /* ----- prêmios ----- */
+  const flutP = $('.premio-flut'), flutImg = $('img', flutP);
+  if (fino && !reduz) {
+    gsap.set(flutP, { xPercent: -50, yPercent: -50, scale: .8 });
+    const xTo = gsap.quickTo(flutP, 'x', { duration: .6, ease: 'power3' }), yTo = gsap.quickTo(flutP, 'y', { duration: .6, ease: 'power3' });
+    let ativo = null, px = -1, py = -1;
+    const mostra = p => {
+      if (p === ativo || (p && px < 0)) return;
+      if (p && !ativo) { xTo(px + 30, px + 30); yTo(py, py); }
+      ativo = p;
+      if (p) { flutImg.src = p.dataset.img; gsap.to(flutP, { opacity: 1, scale: 1, duration: .5, ease: 'power3.out', overwrite: 'auto' }); }
+      else gsap.to(flutP, { opacity: 0, scale: .8, duration: .3, ease: 'power3.out', overwrite: 'auto' });
+    };
+    $$('.premio').forEach(p => {
+      p.addEventListener('mouseenter', e => { px = e.clientX; py = e.clientY; mostra(p); });
+      p.addEventListener('mouseleave', () => mostra(null));
+      p.addEventListener('mousemove', e => { px = e.clientX; py = e.clientY; xTo(px + 30); yTo(py); });
+    });
+    addEventListener('pointermove', e => { px = e.clientX; py = e.clientY; }, { passive: true });
+    document.addEventListener('pointerleave', () => mostra(null));
+    const confere = () => {
+      if (!ativo) return;
+      const el = document.elementFromPoint(px, py);
+      mostra(el ? el.closest('.premio') : null);
+    };
+    if (lenis) lenis.on('scroll', confere); else addEventListener('scroll', confere, { passive: true });
+    ScrollTrigger.create({ trigger: '.premios-sec', start: 'top bottom', end: 'bottom top', onLeave: () => mostra(null), onLeaveBack: () => mostra(null) });
+  }
+
+  /* ----- depoimentos ----- */
+  const faixas = $('.faixas');
+  if (faixas && !reduz) {
+    faixas.classList.add('arrastavel');
+    let visivel = false;
+    new IntersectionObserver(es => { visivel = es[0].isIntersecting; }).observe(faixas);
+    $$('.faixa', faixas).forEach((f, i) => {
+      const sentido = i % 2 ? 1 : -1, ciclo = i % 2 ? 100 : 90;
+      let meio = 0, x = 0, vel = 0, parado = false, arr = null, ux = 0, ut = 0;
+      const mede = () => { meio = f.offsetWidth / 2 + 9; };
+      new ResizeObserver(mede).observe(f);
+      const prende = v => meio ? ((v % meio) - meio) % meio : 0;
+      x = sentido > 0 ? -1 : 0;
+      gsap.ticker.add((t, dt) => {
+        if (!visivel || !meio) return;
+        if (!arr || !arr.ativo) {
+          const alvo = parado ? 0 : sentido * meio / ciclo;
+          vel += (alvo - vel) * Math.min(1, dt / 450);
+          x += vel * dt / 1000;
+        }
+        x = prende(x);
+        f.style.transform = 'translate3d(' + x.toFixed(2) + 'px,0,0)';
+      });
+      f.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') parado = true; });
+      f.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') parado = false; });
+      f.addEventListener('pointerdown', e => {
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        arr = { id: e.pointerId, x0: e.clientX, xi: x, ativo: false };
+        ux = e.clientX; ut = performance.now();
+      });
+      f.addEventListener('pointermove', e => {
+        if (!arr || e.pointerId !== arr.id) return;
+        const dx = e.clientX - arr.x0;
+        if (!arr.ativo && Math.abs(dx) > 4) { arr.ativo = true; vel = 0; f.setPointerCapture(e.pointerId); faixas.classList.add('arrastando'); }
+        if (!arr.ativo) return;
+        const agora = performance.now(), d = Math.max(1, agora - ut);
+        vel = vel * .6 + (e.clientX - ux) / d * 1000 * .4;
+        ux = e.clientX; ut = agora;
+        x = arr.xi + dx;
+      });
+      const solta = e => {
+        if (!arr || e.pointerId !== arr.id) return;
+        if (arr.ativo && performance.now() - ut > 90) vel = 0;
+        vel = Math.max(-3000, Math.min(3000, vel));
+        arr = null; faixas.classList.remove('arrastando');
+      };
+      f.addEventListener('pointerup', solta);
+      f.addEventListener('pointercancel', solta);
+      f.addEventListener('lostpointercapture', e => { if (e.target === f) solta(e); });
+      f.addEventListener('wheel', e => {
+        if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+        e.preventDefault(); x -= e.deltaX;
+      }, { passive: false });
+    });
+  }
+
+  /* ----- livro ----- */
+  const capa = $('.livro-capa'), l3 = $('.livro3d', capa);
+  gsap.set(l3, { rotateY: -24, rotateX: 6 });
+  if (!reduz) gsap.fromTo('.livro-giro', { rotateY: -26, y: 40 }, { rotateY: 0, y: 0, ease: 'none', scrollTrigger: { trigger: capa, start: 'top bottom', end: 'center center', scrub: true } });
+  if (fino && !reduz) {
+    capa.addEventListener('pointermove', e => {
+      const r = capa.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      gsap.to(l3, { rotateY: -24 + x * 26, rotateX: 6 - y * 12, z: 30, duration: .6, ease: 'power3.out', overwrite: 'auto' });
+    });
+    capa.addEventListener('pointerleave', () => gsap.to(l3, { rotateY: -24, rotateX: 6, z: 0, duration: 1, ease: 'elastic.out(1,.6)', overwrite: 'auto' }));
+  }
+
+  /* ----- botões magnéticos ----- */
+  if (fino && !reduz) $$('[data-mag]').forEach(b => {
+    const xTo = gsap.quickTo(b, 'x', { duration: .5, ease: 'power3' }), yTo = gsap.quickTo(b, 'y', { duration: .5, ease: 'power3' });
+    b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); xTo((e.clientX - r.left - r.width / 2) * .22); yTo((e.clientY - r.top - r.height / 2) * .3); });
+    b.addEventListener('pointerleave', () => { xTo(0); yTo(0); });
+  });
+
+  /* ----- vídeo do YouTube ----- */
+  const dlg = $('#videoModal'), quadro = $('.video-frame', dlg);
+  $$('[data-video]').forEach(b => b.addEventListener('click', () => {
+    const titulo = b.dataset.titulo || 'Uma trajetória de dedicação, conquistas e propósito', inicio = +b.dataset.inicio || 0;
+    dlg.classList.toggle('vertical', b.dataset.formato === 'vertical');
+    dlg.setAttribute('aria-label', 'Vídeo: ' + titulo);
+    quadro.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.video}?autoplay=1&rel=0&modestbranding=1${inicio ? '&start=' + inicio : ''}" title="${titulo.replace(/"/g, '&quot;')}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    dlg.showModal(); if (lenis) lenis.stop();
+  }));
+  dlg.addEventListener('close', () => { quadro.innerHTML = ''; if (lenis) lenis.start(); });
+  $('.video-fechar', dlg).addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+  /* ----- formulário ----- */
+  const form = $('#form'), nome = form.elements.nome, erro = $('#e-nome');
+  const limpa = () => { nome.closest('.campo').classList.remove('invalido'); erro.textContent = ''; nome.removeAttribute('aria-invalid'); };
+  nome.addEventListener('input', limpa);
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const n = nome.value.trim();
+    if (!n) { nome.closest('.campo').classList.add('invalido'); nome.setAttribute('aria-invalid', 'true'); erro.textContent = 'Informe o seu nome para continuarmos.'; nome.focus(); return; }
+    limpa();
+    const assunto = form.elements.assunto.value, modo = form.elements.modo.value, msg = form.elements.msg.value.trim();
+    let t = `Olá, escritório! Vim através do seu site. Meu nome é ${n}.`;
+    t += assunto ? ` Gostaria de falar sobre ${assunto.toLowerCase()}.` : ' Gostaria de agendar uma consulta.';
+    t += ` Prefiro atendimento ${modo}.`;
+    if (msg) t += `\n\n${msg}`;
+    alert('Exemplo da Artm: no site real, esta mensagem abriria o WhatsApp do escritório.');
+  });
+
+  /* ----- item ativo do menu ----- */
+  const links = $$('.nav > ul > li > a');
+  links.forEach(a => { const s = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (s) ScrollTrigger.create({ trigger: s, start: 'top 50%', end: 'bottom 50%',
+    onToggle: self => { a.classList.toggle('ativo', self.isActive); if (self.isActive) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); } }); });
+
+  /* ----- endereço com âncora ----- */
+  const inicial = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+  if (inicial) {
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    let aberto = false;
+    const vai = () => { irPara(inicial, true); ScrollTrigger.update(); };
+    vai();
+    addEventListener('load', () => setTimeout(() => { if (!aberto) vai(); }, 80));
+    abertura.then(() => { vai(); aberto = true; });
+  }
+
+  $('#ano').textContent = new Date().getFullYear();
+  ScrollTrigger.sort();
+  addEventListener('load', () => ScrollTrigger.refresh());
+  let ajuste;
+  new ResizeObserver(() => { clearTimeout(ajuste); ajuste = setTimeout(() => ScrollTrigger.refresh(), 200); }).observe(document.getElementById('an') || document.body);
+  document.fonts && document.fonts.ready.then(() => ScrollTrigger.refresh());
+})();
+</script>
+</div>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copiar]');if(!b)return;
+var u=location.href;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).catch(function(){}).then(function(){var t=b.textContent;b.textContent='Link copiado';setTimeout(function(){b.textContent=t},1800)})});</script></body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="sem-js">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>CSC Venda Direta · Projeto da Artm</title>
+<meta name="description" content="Exemplo da Artm de site para concessionária de seminovos: estoque com filtros, ficha de cada carro e contato direto. Não é o site oficial."/>
+<meta name="theme-color" content="#0d0f12"/>
+<script>document.documentElement.classList.remove('sem-js');document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('reduz');</script>
+<link rel="stylesheet" href="vendor/lenis.css"/>
+<link rel="stylesheet" href="site.css"/>
+</head>
+<body>
+<div class="selo">Projeto da Artm · não é o site oficial</div>
+
+<div class="abre" aria-hidden="true">
+  <div class="abre-estrada"></div>
+  <div class="abre-in">
+    <span class="abre-marca">C<b>S</b>C</span>
+    <span class="abre-linha"><i></i></span>
+    <span class="abre-n">0%</span>
+  </div>
+</div>
+
+<header class="topo" id="topo">
+  <div class="wrap topo-in">
+    <a class="logo" href="#inicio" aria-label="CSC Venda Direta, início">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 31c0-5 3-9 8-10l6-7c1-1 2-2 4-2h8c2 0 3 1 4 2l4 7c3 1 5 3 5 7v3H6z"/><circle cx="15" cy="35" r="4" fill="#0d0f12"/><circle cx="35" cy="35" r="4" fill="#0d0f12"/></svg>
+      <span><b>CSC</b><small>Venda Direta</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#estoque">Estoque</a><a href="#como">Como funciona</a><a href="#troca">Troca e financiamento</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="#contato" data-wa>Falar no WhatsApp</a>
+    <button class="menu-b" type="button" aria-label="Abrir menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h14M3 14h14"/></svg></button>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <div class="hero-img" style="background-image:url(fotos/ambiente-estrada.jpg)"></div>
+  <div class="wrap">
+    <p class="rotulo" data-h>Seminovos · compra direta</p>
+    <h1 class="tit" data-h>Seu próximo carro, <em>sem rodeio.</em></h1>
+    <p class="lead" data-h>Veja o estoque com preço na tela, escolha o que gostou e fale direto com a loja. Sem formulário longo e sem esperar ligação.</p>
+    <div class="hero-bt" data-h><a class="btn" href="#estoque">Ver o estoque</a><a class="btn fantasma" href="#contato" data-wa>Falar no WhatsApp</a></div>
+    <div class="nums" data-h>
+      <div><b data-n="total">0</b><span>carros no estoque</span></div>
+      <div><b id="n-preco">—</b><span>a partir de</span></div>
+      <div><b data-n="marcas">0</b><span>marcas à escolha</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div class="faixa-t" id="faixa"></div></div>
+
+<section class="sec estoque" id="estoque">
+  <div class="wrap">
+    <p class="rotulo" data-r>Estoque</p>
+    <h2 class="tit" data-r>Escolha pelo que <em>importa.</em></h2>
+    <p class="lead" data-r>Filtre por marca, faixa de preço ou busque pelo modelo. Toque no carro para ver a ficha completa.</p>
+    <div class="filtros" role="search">
+      <label><span>Buscar</span><input id="busca" type="search" placeholder="Ex.: Onix, Corolla, automático" autocomplete="off"/></label>
+      <label><span>Preço</span><select id="faixa-preco"><option value="">Qualquer valor</option><option value="0-40000">Até R$ 40 mil</option><option value="40000-60000">R$ 40 a 60 mil</option><option value="60000-80000">R$ 60 a 80 mil</option><option value="80000-999999">Acima de R$ 80 mil</option></select></label>
+      <label><span>Câmbio</span><select id="cambio"><option value="">Todos</option><option>Manual</option><option>Automático</option></select></label>
+      <label><span>Ordenar</span><select id="ordem"><option value="">Mais recentes</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option><option value="novo">Ano mais novo</option></select></label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por marca"></div>
+    <p class="cont" id="cont" aria-live="polite"></p>
+    <div class="grade" id="grade"></div>
+  </div>
+</section>
+
+<section class="trilho-sec" id="como">
+  <div class="wrap trilho-cab">
+    <p class="rotulo" data-r>Como funciona</p>
+    <h2 class="tit" data-r>Do anúncio à chave, <em>em cinco passos.</em></h2>
+  </div>
+  <div class="pin" id="pin">
+    <div class="trilho" id="trilho">
+      <article class="etapa"><i>01</i><div><h3>Escolha no site</h3><p>Navegue pelo estoque, compare preços e abra a ficha dos carros que chamaram a atenção.</p></div></article>
+      <article class="etapa"><i>02</i><div><h3>Fale com a loja</h3><p>Um toque e a conversa abre no WhatsApp, já com o carro escolhido na mensagem.</p></div></article>
+      <article class="etapa"><i>03</i><div><h3>Visite e teste</h3><p>Combine o horário, veja o carro de perto e faça o test drive com calma.</p></div></article>
+      <article class="etapa"><i>04</i><div><h3>Troca e pagamento</h3><p>Se tiver carro na troca, ele é avaliado na hora. Financiamento depende da sua entrada e do banco.</p></div></article>
+      <article class="etapa"><i>05</i><div><h3>Leve para casa</h3><p>Documentos conferidos, acerto final e chave na mão.</p></div></article>
+    </div>
+    <div class="prog"><i></i></div>
+  </div>
+</section>
+
+<section class="sec" id="troca">
+  <div class="wrap">
+    <p class="rotulo" data-r>Troca e financiamento</p>
+    <h2 class="tit" data-r>Pagar do seu jeito, <em>sem pegadinha.</em></h2>
+    <div class="duo">
+      <div class="cx" data-r><p class="rotulo">Seu carro na troca</p><h3>Avalie o seu usado antes de visitar.</h3><p>Mande modelo, ano, km e fotos pelo WhatsApp. A loja responde com a avaliação e você já chega sabendo o valor.</p><a class="btn fantasma" href="#contato" data-wa>Avaliar meu carro</a></div>
+      <div class="cx" data-r><p class="rotulo">Financiamento</p><h3>A parcela depende da entrada e do banco.</h3><p>O valor da parcela muda conforme a entrada, o prazo e a análise do banco. Peça uma simulação e compare antes de decidir.</p><a class="btn fantasma" href="#contato" data-wa>Pedir simulação</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec depo" id="depoimentos">
+  <div class="wrap">
+    <p class="rotulo" data-r>Depoimentos</p>
+    <h2 class="tit" data-r>Quem comprou, <em>conta.</em></h2>
+    <div class="depo-vazio" data-r><b>Espaço reservado para depoimentos reais.</b>O site atual da loja ainda não publica nenhum, então este exemplo não inventa nome nem opinião de cliente.</div>
+  </div>
+</section>
+
+<section class="cta" id="contato">
+  <div class="wrap">
+    <p class="rotulo" data-r>Contato</p>
+    <h2 class="tit" data-r>Gostou de algum? <em>Vamos conversar.</em></h2>
+    <p class="lead" data-r>Fale com a loja agora e combine a visita. Telefone e endereço entram aqui quando o cliente passar os dados oficiais.</p>
+    <a class="btn" href="#contato" data-wa data-r>Chamar no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p>Projeto feito pela Artm como exemplo, usando o estoque e os preços públicos do site da CSC Venda Direta. Não é o site oficial e a loja não tem relação com este projeto. Preços e disponibilidade podem mudar: confirme com a loja.</p>
+    <p>Fotos ilustrativas de licença livre (Wikimedia Commons), podendo ser de modelo semelhante ao anunciado. Créditos em fotos/creditos.md. Nenhuma mensagem é enviada a partir desta página.</p>
+  </div>
+</footer>
+
+<div class="barra"><a class="btn" href="#estoque">Estoque</a><a class="btn fantasma" href="#contato" data-wa>WhatsApp</a></div>
+
+<dialog class="ficha" id="ficha" aria-label="Ficha do carro">
+  <button class="ficha-x" type="button" aria-label="Fechar" data-fechar>×</button>
+  <div class="ficha-in" data-lenis-prevent>
+    <div class="ficha-img" id="f-img"></div>
+    <div class="ficha-tx">
+      <p class="rotulo" id="f-marca"></p><h2 id="f-nome"></h2><span class="preco" id="f-preco"></span>
+      <dl class="dl" id="f-dl"></dl>
+      <a class="btn" href="#contato" data-wa>Tenho interesse</a>
+      <a class="btn fantasma" href="#contato" data-wa>Simular financiamento</a>
+      <p class="aviso">Exemplo da Artm: no site real, estes botões abrem o WhatsApp da loja com o carro escolhido.</p>
+    </div>
+  </div>
+</dialog>
+
+<script src="dados.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

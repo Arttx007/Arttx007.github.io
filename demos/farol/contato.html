@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contato da Torre Farol (projeto conceito). O formulário é uma demonstração.">
+<title>Contato — Torre Farol (projeto conceito)</title>
+<link rel="icon" href="./icons/farol.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/main-B3xJKY76.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-aR2cYiWJ.css">
+</head>
+<body data-pagina="contato">
+<div class="veil"></div>
+
+<a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+<button class="nav-btn" data-open="menu"><i></i><i></i><i></i><span>Menu</span></button>
+<div class="bar" aria-hidden="true"><i></i></div>
+
+
+<main id="page">
+  <section class="contato">
+    <div class="wrap grid">
+      <div class="contato-info reveal">
+        <h1>Fale com a gente</h1>
+        <dl>
+          <dt>Endereço</dt><dd>Avenida do Farol, 100 · Recife, PE</dd>
+          <dt>E-mail</dt><dd>contato@torrefarol.example</dd>
+        </dl>
+        <p>Projeto conceito: o endereço e o e-mail são inventados.</p>
+      </div>
+      <form class="formulario reveal">
+        <label>Nome<input name="nome" autocomplete="name" required maxlength="80"></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+        <label>Telefone<input name="telefone" type="tel" autocomplete="tel" maxlength="20"></label>
+        <label>Assunto
+          <select name="assunto" required>
+            <option value="">Escolha um assunto</option>
+            <option>Apresentação reservada</option>
+            <option>Salas disponíveis</option>
+            <option>Outro assunto</option>
+          </select>
+        </label>
+        <label>Mensagem<textarea name="mensagem" rows="3" required maxlength="1000"></textarea></label>
+        <label class="aceite"><input type="checkbox" name="aceite" required> Entendi que é uma demonstração e que nada será enviado.</label>
+        <button class="btn" type="submit">Enviar mensagem <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></button>
+        <p class="aviso" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<p class="cue mobile-cue"><b>Role</b><br>Para explorar</p>
+<button class="more" aria-expanded="false" aria-label="Rodapé"><svg><use href="./icons/sprite.svg#cross-icon"/></svg></button>
+<footer>
+  <div>
+    <span>© 2026 Torre Farol. Projeto conceito, empreendimento fictício.</span>
+    <nav><a href="https://arttx007.github.io/" target="_blank" rel="noopener">Feito por Arthur Mendes</a></nav>
+  </div>
+  <div class="social">
+    <a href="https://github.com/Arttx007" target="_blank" rel="noopener" aria-label="GitHub de Arthur Mendes">GitHub</a>
+    <hr>
+    <button class="audio" aria-pressed="false" aria-label="Música"><svg><use href="./icons/sprite.svg#audio-icon"/></svg></button>
+  </div>
+</footer>
+<audio src="./media/music.mp3" loop preload="none"></audio>
+
+<div class="cursor" aria-hidden="true">
+  <svg viewBox="0 0 230 230"><circle cx="115" cy="115" r="114"/><circle class="ring" cx="115" cy="115" r="114" pathLength="1"/></svg>
+  <i></i><span>Clique e role</span>
+</div>
+
+<dialog id="menu" aria-label="Menu" data-lenis-prevent>
+  <video muted loop playsinline preload="none" aria-hidden="true"></video>
+  <a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+  <button class="close" aria-label="Fechar"></button>
+  <nav class="wrap">
+    <div class="menu-main">
+      <a href="index.html">O projeto</a>
+      <a href="espacos.html">Os espaços</a>
+      <a href="regiao.html">A região</a>
+    </div>
+    <div class="menu-side">
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </nav>
+</dialog>
+
+</body>
+</html>

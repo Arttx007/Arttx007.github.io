@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Os espaços da Torre Farol: embasamento, miolo e mirante. Projeto conceito.">
+<title>Os espaços — Torre Farol (projeto conceito)</title>
+<link rel="icon" href="./icons/farol.svg" type="image/svg+xml">
+
+  <script type="module" crossorigin src="./assets/main-B3xJKY76.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-aR2cYiWJ.css">
+</head>
+<body data-pagina="espacos">
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="veil"></div>
+
+<a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+<button class="nav-btn" data-open="menu"><i></i><i></i><i></i><span>Menu</span></button>
+<div class="bar" aria-hidden="true"><i></i></div>
+
+
+<main id="page">
+  <section class="hero" data-cena>
+    <div class="hero-in">
+      <div class="hero-title reveal">
+        <span class="over">Torre Farol</span>
+        <h1>Os espaços</h1>
+      </div>
+      <div class="wrap grid hero-text reveal">
+        <p class="cue hero-cue"><b>Role a página</b><br>Para entrar na torre</p>
+        <p class="hero-p"><b>Três partes, uma torre</b>.<br>A base recebe a cidade, o miolo guarda o trabalho e o alto fica com a vista.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" data-cena data-abre="base">
+    <div class="sticky">
+      <div class="wrap services-in reveal">
+        <p class="over">O <b>embasamento</b></p>
+        <h2 aria-label="A base" data-split>A base</h2>
+        <button class="btn" data-open="base" aria-label="Conhecer a base">Conhecer <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="services direita" data-cena data-abre="miolo">
+    <div class="sticky">
+      <div class="wrap services-in reveal">
+        <p class="over">Os <b>escritórios</b></p>
+        <h2 aria-label="O miolo" data-split>O miolo</h2>
+        <button class="btn" data-open="miolo" aria-label="Conhecer o miolo">Conhecer <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" data-cena data-abre="vista">
+    <div class="sticky">
+      <div class="wrap services-in reveal">
+        <p class="over">O <b>alto</b></p>
+        <h2 aria-label="A vista" data-split>A vista</h2>
+        <button class="btn" data-open="vista" aria-label="Conhecer a vista">Conhecer <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco direita" data-cena>
+    <div class="wrap grid">
+      <div class="texto reveal">
+        <h2>Seu escritório, do jeito que você quiser</h2>
+        <p class="lead">A planta é livre: elevadores, escadas e banheiros ficam no núcleo, e o resto é seu.</p>
+        <p>Dá para ocupar meio andar e crescer depois, juntar dois pavimentos com uma escada interna ou reservar o terraço para a equipe. A estrutura foi pensada para a parede mudar de lugar sem obra pesada.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" data-cena>
+    <div class="wrap grid">
+      <div class="texto reveal">
+        <h2>Um desenho que provoca, inspira e eleva</h2>
+        <p class="lead">Quem trabalha perto da janela, com sombra e vento, pensa melhor.</p>
+      </div>
+      <figure class="retrato reveal">
+        <img src="./media/foto-lounge.jpg" alt="Lounge com sofás e luz natural" loading="lazy">
+        <figcaption>Princípio do projeto: nenhum posto de trabalho a mais de doze metros de uma janela.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="bloco direita" data-cena>
+    <div class="wrap grid">
+      <div class="texto reveal">
+        <h2>Cresce junto com a empresa</h2>
+        <ul class="lista">
+          <li>Andares divididos em zonas, com corredores curtos entre elas</li>
+          <li>Saguão reservado para a diretoria</li>
+          <li>Recepções independentes por grupo de andares</li>
+          <li>Dez elevadores rápidos para pessoas</li>
+          <li>Três elevadores de serviço, longe da entrada principal</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" data-cena>
+    <div class="wrap grid">
+      <div class="texto reveal">
+        <h2>Render mais, gastar menos</h2>
+        <p class="lead">Metas que o projeto persegue desde o primeiro desenho.</p>
+        <ul class="lista">
+          <li>Vidro que deixa a luz entrar e segura o calor</li>
+          <li>Ar-condicionado com filtragem fina e controle por zona</li>
+          <li>Reuso da água da chuva nos jardins</li>
+          <li>Medidores por andar, para cada empresa ver o que gasta</li>
+          <li>Vagas com recarga para carro elétrico</li>
+          <li>Bicicletário com vestiário</li>
+          <li>Materiais recicláveis na obra e nos acabamentos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa" data-cena aria-label="Imagens do projeto">
+    <div class="faixa-trilho">
+      <img src="./media/foto-saguao.jpg" alt="Saguão" loading="lazy">
+      <img src="./media/foto-terraco.jpg" alt="Terraço ajardinado" loading="lazy">
+      <img src="./media/foto-recepcao.jpg" alt="Recepção" loading="lazy">
+      <img src="./media/foto-entardecer.jpg" alt="A torre ao entardecer" loading="lazy">
+      <img src="./media/foto-lounge.jpg" alt="Lounge" loading="lazy">
+      <img src="./media/foto-base.jpg" alt="Embasamento da torre" loading="lazy">
+    </div>
+  </section>
+
+  <section class="next" data-cena>
+    <div class="wrap grid">
+      <div class="next-box">
+        <p class="cue next-cue"><b>Continue</b><br>explorando</p>
+        <span class="count">02</span>
+        <p class="next-title">A região</p>
+        <a class="btn" href="regiao.html" aria-label="Descobrir a região">Descobrir <svg><use href="./icons/sprite.svg#arrow-next-btn"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<p class="cue mobile-cue"><b>Role</b><br>Para explorar</p>
+<button class="more" aria-expanded="false" aria-label="Rodapé"><svg><use href="./icons/sprite.svg#cross-icon"/></svg></button>
+<footer>
+  <div>
+    <span>© 2026 Torre Farol. Projeto conceito, empreendimento fictício.</span>
+    <nav><a href="https://arttx007.github.io/" target="_blank" rel="noopener">Feito por Arthur Mendes</a></nav>
+  </div>
+  <div class="social">
+    <a href="https://github.com/Arttx007" target="_blank" rel="noopener" aria-label="GitHub de Arthur Mendes">GitHub</a>
+    <hr>
+    <button class="audio" aria-pressed="false" aria-label="Música"><svg><use href="./icons/sprite.svg#audio-icon"/></svg></button>
+  </div>
+</footer>
+<audio src="./media/music.mp3" loop preload="none"></audio>
+
+<div class="cursor" aria-hidden="true">
+  <svg viewBox="0 0 230 230"><circle cx="115" cy="115" r="114"/><circle class="ring" cx="115" cy="115" r="114" pathLength="1"/></svg>
+  <i></i><span>Clique e role</span>
+</div>
+
+<dialog id="menu" aria-label="Menu" data-lenis-prevent>
+  <video muted loop playsinline preload="none" aria-hidden="true"></video>
+  <a class="logo" href="index.html" aria-label="Torre Farol, início"><svg><use href="./icons/sprite.svg#logo"/></svg></a>
+  <button class="close" aria-label="Fechar"></button>
+  <nav class="wrap">
+    <div class="menu-main">
+      <a href="index.html">O projeto</a>
+      <a href="espacos.html">Os espaços</a>
+      <a href="regiao.html">A região</a>
+    </div>
+    <div class="menu-side">
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </nav>
+</dialog>
+
+
+<dialog id="base" class="painel" aria-label="A base" data-lenis-prevent>
+  <div class="ov-chrome">
+    <svg class="ov-logo"><use href="./icons/sprite.svg#logo"/></svg>
+    <button class="close" aria-label="Fechar"></button>
+  </div>
+  <div class="ov-scroll" tabindex="-1" autofocus>
+    <div class="ov-in">
+      <header class="ov-title"><p class="over">A base</p><h2>Uma praça com teto</h2></header>
+      <div class="pair first">
+        <p class="lead">O embasamento é a parte da torre que pertence também à rua.</p>
+        <p>São dois andares envidraçados com lojas, café e a recepção principal, cobertos por um jardim. Quem passa atravessa por dentro em vez de dar a volta no quarteirão.</p>
+      </div>
+      <img class="poster" src="./media/foto-base.jpg" alt="Embasamento envidraçado com jardim na cobertura" loading="lazy">
+      <div class="gallery">
+        <figure><img src="./media/foto-saguao.jpg" alt="Saguão principal" loading="lazy"><figcaption>O saguão tem pé-direito duplo e um balcão que se vê da porta.</figcaption></figure>
+        <figure><img src="./media/foto-recepcao.jpg" alt="Recepção com pilares" loading="lazy"><figcaption>A recepção separa visitantes e moradores do prédio sem catraca no caminho.</figcaption></figure>
+        <figure><img src="./media/foto-lounge.jpg" alt="Lounge de espera" loading="lazy"><figcaption>Quem chega cedo espera sentado, com café por perto.</figcaption></figure>
+      </div>
+      <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+      <div class="pair"><h3>Para quem passa</h3><p>Calçada larga, árvores e bancos na frente de toda a fachada, abertos o dia inteiro.</p></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="miolo" class="painel" aria-label="O miolo" data-lenis-prevent>
+  <div class="ov-chrome">
+    <svg class="ov-logo"><use href="./icons/sprite.svg#logo"/></svg>
+    <button class="close" aria-label="Fechar"></button>
+  </div>
+  <div class="ov-scroll" tabindex="-1" autofocus>
+    <div class="ov-in">
+      <header class="ov-title"><p class="over">O miolo</p><h2>Onde o trabalho acontece</h2></header>
+      <div class="pair first">
+        <p class="lead">Lajes inteiras, claras e fáceis de dividir.</p>
+        <p>Os pavimentos de escritório ocupam os volumes do meio. A fachada de vidro traz luz dos quatro lados e as lajes salientes fazem sombra nas horas mais quentes.</p>
+      </div>
+      <img class="poster" src="./media/foto-torre.jpg" alt="Os pavimentos de escritório vistos de fora" loading="lazy">
+      <div class="gallery">
+        <figure><img src="./media/foto-lounge.jpg" alt="Área de convivência de um andar" loading="lazy"><figcaption>Cada andar pode ter sua própria sala de estar.</figcaption></figure>
+        <figure><img src="./media/foto-recepcao.jpg" alt="Recepção de um andar" loading="lazy"><figcaption>Empresas grandes montam a recepção logo na saída do elevador.</figcaption></figure>
+        <figure><img src="./media/foto-terraco.jpg" alt="Terraço ajardinado" loading="lazy"><figcaption>Os terraços ajardinados ficam a um lance de escada.</figcaption></figure>
+      </div>
+      <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+      <div class="pair reverse"><h3>Para se concentrar</h3><p>Forro acústico, piso elevado para os cabos e ar regulado por zona, para a sala de reunião não brigar com a mesa da janela.</p></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="vista" class="painel" aria-label="A vista" data-lenis-prevent>
+  <div class="ov-chrome">
+    <svg class="ov-logo"><use href="./icons/sprite.svg#logo"/></svg>
+    <button class="close" aria-label="Fechar"></button>
+  </div>
+  <div class="ov-scroll" tabindex="-1" autofocus>
+    <div class="ov-in">
+      <header class="ov-title"><p class="over">A vista</p><h2>O farol no alto</h2></header>
+      <div class="pair first">
+        <p class="lead">Os últimos andares veem o rio, o porto e o mar na mesma volta.</p>
+        <p>O volume mais alto guarda salas de reunião, um restaurante e o mirante. À noite, a luz no topo fica acesa e dá nome ao prédio.</p>
+      </div>
+      <img class="poster" src="./media/foto-entardecer.jpg" alt="A torre iluminada ao entardecer" loading="lazy">
+      <div class="gallery">
+        <figure><img src="./media/foto-bairro.jpg" alt="O bairro visto do alto" loading="lazy"><figcaption>Lá de cima, o bairro inteiro cabe na janela.</figcaption></figure>
+        <figure><img src="./media/foto-terraco.jpg" alt="Terraço com deck e plantas" loading="lazy"><figcaption>Os terraços são protegidos do sol e abertos ao vento.</figcaption></figure>
+        <figure><img src="./media/foto-torre.jpg" alt="O topo da torre" loading="lazy"><figcaption>O volume do topo avança sobre o resto e marca a silhueta.</figcaption></figure>
+      </div>
+      <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+      <div class="pair"><h3>Para fechar o dia</h3><p>Mesas ao ar livre voltadas para o pôr do sol, para quem trabalha na torre e para quem vem visitar.</p></div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>

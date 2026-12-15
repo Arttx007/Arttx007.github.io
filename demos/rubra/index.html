@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tour 3D para Empreendimentos | Rubra</title>
+<meta name="description" content="Maquete 3D de imóvel na planta: o cliente gira o prédio, escolhe o andar, confere o sol e chama o seu time pelo link.">
+<meta name="theme-color" content="#060608">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tour 3D para Empreendimentos | Rubra">
+<meta property="og:description" content="Mostre o prédio antes do primeiro tijolo, num link que abre no celular.">
+<meta property="og:image" content="assets/duasluas.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500;600&family=Instrument+Sans:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/fx.css">
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- i18n:inicio -->
+<style id="i18n-css">.nav-end{display:flex;align-items:center;gap:8px}.lang-sw{position:relative}.lang-sw summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:999px;font:600 12px/1 "Red Hat Mono",sans-serif;letter-spacing:.12em;color:#a3a3ad;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);transition:color .2s,border-color .2s}.lang-sw summary::-webkit-details-marker{display:none}.lang-sw summary::before{content:"";width:14px;height:14px;opacity:.85;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a3a3ad' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18'/%3E%3C/svg%3E") center/contain no-repeat}.lang-sw summary:hover,.lang-sw[open] summary{color:#f5f5f7;border-color:rgba(230, 37, 52,.5)}.lang-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:150px;padding:6px;border-radius:14px;background:rgba(14,14,18,.97);border:1px solid rgba(255,255,255,.12);box-shadow:0 20px 50px -10px #000;display:grid;gap:2px;z-index:70}.lang-menu a{padding:9px 12px;border-radius:10px;font:500 14px/1.2 Instrument Sans,sans-serif;color:#a3a3ad;text-align:left}.lang-menu a:hover{background:rgba(255,255,255,.06);color:#f5f5f7}.lang-menu a[aria-current]{color:#E62534}.bio .lang-sw{position:absolute;top:14px;right:10px;z-index:5}.nav-links a{white-space:nowrap}@media(max-width:1180px){.nav-links a{padding-left:9px;padding-right:9px}.lang-sw summary::before{display:none}}@media(max-width:1020px){.nav-links{display:none}}@media(max-width:640px){.lang-sw summary{padding:0 10px}}@media(max-width:400px){.nav-end{gap:6px}.lang-sw summary{padding:0 9px}.lang-sw summary::before{display:none}.nav-end .btn-sm{padding:0 12px;font-size:13px}}</style>
+<!-- i18n:fim -->
+</head>
+<body>
+<a class="skip" href="#topo">Pular para o conteúdo</a>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="#topo" class="brand" aria-label="Rubra — início">
+      <img src="assets/logo.svg" alt="" width="26" height="26">
+      <span>Rubra</span>
+      <em>Tour 3D</em>
+    </a>
+    <nav class="nav-links" aria-label="Seções">
+      <a href="#solucao">Solução</a>
+      <a href="#demo">Demonstrações</a>
+      <a href="#jornada">Como vende</a>
+      <a href="#resultados">Na prática</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <div class="nav-end"><!-- i18n:inicio --><!-- i18n:fim --><a href="#orcamento" class="btn btn-primary btn-sm" data-track="nav_cta">Solicitar orçamento</a></div>
+  </div>
+</header>
+
+<main id="topo" tabindex="-1">
+
+<!-- ================= 1. HERO — o chamado ================= -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="hero-grid"></div>
+  </div>
+
+  <div class="wrap hero-copy">
+    <a href="#demo" class="pill rv">
+      <span class="pill-tag">Novo</span>
+      Maquete 3D para imóvel na planta
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <h1 class="display split">Mostre o prédio antes do primeiro <span class="grad">tijolo.</span></h1>
+
+    <p class="lead hero-lead rv" style="--d:.5s">
+      Seu cliente abre um link, gira a maquete, escolhe o andar e confere o sol da unidade. Quando ele chama você, <strong>já sabe o que quer</strong>.
+    </p>
+
+    <div class="cta-row rv" style="--d:.65s">
+      <a href="#orcamento" class="btn btn-primary btn-lg magnetic" data-track="hero_cta">
+        Pedir orçamento
+        <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#demo" class="btn btn-ghost btn-lg" data-track="hero_demo">
+        <span class="play-dot"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>
+        Abrir uma demonstração
+      </a>
+    </div>
+    <p class="micro rv" style="--d:.75s">Sem compromisso · Conversa direta no WhatsApp</p>
+  </div>
+
+  <div class="stage wrap" id="stage">
+    <div class="device" id="device">
+      <div class="device-bar">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>seusite.com.br/duasluas</span>
+        <span class="live"><i></i>Ao vivo</span>
+      </div>
+      <button class="device-screen" data-open-tour="duasluas" aria-label="Abrir o tour 3D do Condomínio Duas Luas">
+        <img src="assets/duasluas.jpg" alt="Tour 3D do Condomínio Duas Luas: edifício residencial com lista de tipologias, espelho de unidades e controles de maquete" width="1600" height="1000" fetchpriority="high">
+        <span class="screen-cta"><span class="play-dot big"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>Toque para explorar ao vivo</span>
+      </button>
+    </div>
+
+    <div class="chip chip-1 float" aria-hidden="true">
+      <span class="sun-ico"></span>
+      <div><b>Poente</b><small>sol da tarde · 32 unidades</small></div>
+    </div>
+    <div class="chip chip-2 float" style="--fd:1.2s" aria-hidden="true">
+      <span class="dot ok"></span>
+      <div><b>Apto 1204 · disponível</b><small>2 quartos com suíte e varanda</small></div>
+    </div>
+    <div class="chip chip-3 float" style="--fd:.6s" aria-hidden="true">
+      <span class="heart">♥</span>
+      <div><b>3 unidades favoritadas</b><small>pelo mesmo cliente, às 22h14</small></div>
+    </div>
+    <div class="chip chip-4 float" style="--fd:1.8s" aria-hidden="true">
+      <span class="dot hot"></span>
+      <div><b>Novo lead · quer atendimento</b><small>interesse: Apto 1204 · agora</small></div>
+    </div>
+  </div>
+
+  <div class="wrap audience rv">
+    <p>Para quem vende o que ainda vai ser construído</p>
+    <ul>
+      <li>Corretores</li><li>Imobiliárias</li><li>Incorporadoras</li><li>Construtoras</li><li>Loteadoras</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Marquee de capacidades -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Escolha andar por andar</span><i>✦</i><span>Sol da manhã ou da tarde</span><i>✦</i><span>Espelho de vendas</span><i>✦</i><span>Planta e áreas</span><i>✦</i><span>Modo explodir</span><i>✦</i><span>Lazer interativo</span><i>✦</i><span>Filtro por tipologia</span><i>✦</i><span>Favoritos</span><i>✦</i><span>Tour guiado</span><i>✦</i><span>Captação de leads</span><i>✦</i><span>Lotes por quadra</span><i>✦</i><span>Medidas, sol e cota</span><i>✦</i>
+    <span>Escolha andar por andar</span><i>✦</i><span>Sol da manhã ou da tarde</span><i>✦</i><span>Espelho de vendas</span><i>✦</i><span>Planta e áreas</span><i>✦</i><span>Modo explodir</span><i>✦</i><span>Lazer interativo</span><i>✦</i><span>Filtro por tipologia</span><i>✦</i><span>Favoritos</span><i>✦</i><span>Tour guiado</span><i>✦</i><span>Captação de leads</span><i>✦</i><span>Lotes por quadra</span><i>✦</i><span>Medidas, sol e cota</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ================= 2. PROBLEMA — o mundo comum ================= -->
+<section class="sec" id="problema">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">O problema</span>
+      <h2>É difícil querer o que <span class="muted">não dá para enxergar.</span></h2>
+      <p class="lead">Quem compra na planta precisa imaginar altura, luz e tamanho a partir de linhas num papel. E costuma fazer isso sozinho, no celular, depois do expediente.</p>
+    </div>
+
+    <div class="pain-grid">
+      <article class="card spot rv">
+        <span class="num">01</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h8v9M11 3v5M15 12h6"/></svg></div>
+        <h3>Planta não é paisagem</h3>
+        <p>Cotas e hachuras não contam como a sala fica às cinco da tarde.</p>
+      </article>
+      <article class="card spot rv" style="--d:.08s">
+        <span class="num">02</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+        <h3>Arquivo que ninguém reabre</h3>
+        <p>O book chega no WhatsApp e se perde entre as mensagens do dia.</p>
+      </article>
+      <article class="card spot rv" style="--d:.16s">
+        <span class="num">03</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Maquete tem endereço e horário</h3>
+        <p>Quem mora longe ou trabalha até tarde não chega até ela.</p>
+      </article>
+      <article class="card spot rv" style="--d:.24s">
+        <span class="num">04</span>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17h.01"/></svg></div>
+        <h3>Dúvida sem resposta esfria</h3>
+        <p>O interesse existia, mas ficou uma pergunta no ar e a conversa parou.</p>
+      </article>
+    </div>
+
+    <!-- Antes x Depois -->
+    <div class="compare-wrap rv">
+      <div class="compare-head">
+        <h3>Compare você mesmo.</h3>
+        <p>De um lado, a planta enviada hoje; do outro, a mesma obra em 3D.</p>
+      </div>
+      <div class="compare" id="compare" style="--pos:50%">
+        <div class="cmp-before" aria-hidden="true">
+          <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <pattern id="g1" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" fill="none" stroke="#2a3550" stroke-width="1"/></pattern>
+              <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v10" stroke="#5b6b92" stroke-width="1.4"/></pattern>
+            </defs>
+            <rect width="1600" height="1000" fill="#0d1424"/>
+            <rect width="1600" height="1000" fill="url(#g1)"/>
+            <g fill="none" stroke="#8fa3cf" stroke-width="2">
+              <rect x="560" y="250" width="820" height="560"/>
+              <rect x="1080" y="270" width="270" height="380" fill="url(#hatch)"/>
+              <rect x="600" y="300" width="400" height="240"/>
+              <g stroke-dasharray="6 6" stroke-width="1.4">
+                <path d="M620 330h360M620 380h360M620 430h360M620 480h360"/>
+                <path d="M680 320v200M760 320v200M840 320v200M920 320v200"/>
+              </g>
+              <rect x="600" y="600" width="170" height="160"/>
+              <rect x="630" y="630" width="110" height="60" rx="6"/>
+              <rect x="800" y="610" width="180" height="120"/>
+              <circle cx="890" cy="770" r="24"/>
+              <rect x="1010" y="690" width="110" height="90"/>
+              <path d="M560 840h820M560 860h820" stroke-width="1.2"/>
+              <path d="M480 200v680M500 200v680" stroke-width="1.2"/>
+            </g>
+            <g fill="#8fa3cf" font-family="Instrument Sans, sans-serif" font-size="18" letter-spacing="2">
+              <text x="1110" y="470">TORRE · 18 PAV.</text>
+              <text x="720" y="565">ESTACIONAMENTO</text>
+              <text x="620" y="785">PISCINA</text>
+              <text x="820" y="680">GOURMET</text>
+              <text x="1020" y="740">QUADRA</text>
+              <text x="900" y="895">RUA</text>
+            </g>
+            <g fill="#5d6f99" font-family="Instrument Sans, sans-serif" font-size="14">
+              <text x="560" y="235">← 42,50 m →</text>
+              <text x="1395" y="530" transform="rotate(90 1395 530)">← 28,00 m →</text>
+            </g>
+            <g transform="translate(160 160)" fill="none" stroke="#8fa3cf" stroke-width="2">
+              <circle r="40"/><path d="M0-55V55M-55 0H55"/><text y="-64" x="-6" fill="#8fa3cf" stroke="none" font-family="Instrument Sans" font-size="18">N</text>
+            </g>
+            <text x="160" y="920" fill="#5d6f99" font-family="Instrument Sans, sans-serif" font-size="16" letter-spacing="3">IMPLANTAÇÃO — FOLHA 03/40 — ESC. 1:250</text>
+          </svg>
+        </div>
+        <div class="cmp-after">
+          <img src="assets/prumo.jpg" alt="Tour 3D do Edifício Prumo: torre de 18 andares com lazer, estacionamento e seleção de andares" loading="lazy" width="1600" height="1000">
+        </div>
+        <span class="cmp-label l">Hoje · planta em PDF</span>
+        <span class="cmp-label r">Com Rubra · tour 3D</span>
+        <div class="cmp-handle" aria-hidden="true"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+        <input type="range" min="0" max="100" value="50" class="cmp-range" aria-label="Comparar planta em PDF com tour 3D">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. O CUSTO — o que está em jogo ================= -->
+<section class="sec sec-stakes" id="custo">
+  <div class="wrap narrow">
+    <span class="eyebrow rv">O que a planta deixa de contar</span>
+    <p class="reveal-text" id="revealText">O corretor repete as mesmas explicações, o cliente adia a visita e a comparação acaba sendo só de preço.</p>
+    <p class="stakes-turn rv">O produto é bom. <span class="grad">Falta ele aparecer.</span></p>
+  </div>
+</section>
+
+<!-- ================= 4. O GUIA ================= -->
+<section class="sec" id="guia">
+  <div class="wrap guide">
+    <div class="guide-copy rv">
+      <span class="eyebrow">Quem faz</span>
+      <h2>A Rubra faz o projeto <span class="grad">virar lugar.</span></h2>
+      <p class="lead">Pegamos plantas e implantação e montamos um empreendimento que dá para percorrer. A ideia é simples: quem entende o que está comprando decide com mais segurança.</p>
+      <ul class="checks">
+        <li><b>Cada tela responde algo.</b> Andar, sol, planta ou lazer: nada está ali só de enfeite.</li>
+        <li><b>Feito para a conversa de venda.</b> Os botões levam ao contato no momento em que a dúvida aparece.</li>
+        <li><b>Abre no navegador.</b> Sem instalar nada e sem criar conta.</li>
+      </ul>
+    </div>
+    <div class="guide-visual rv" style="--d:.15s">
+      <div class="emblem">
+        <div class="emblem-ring"></div>
+        <div class="emblem-ring r2"></div>
+        <img src="assets/logo.svg" alt="Logo Rubra" width="120" height="118">
+      </div>
+      <ol class="timeline">
+        <li><span>01</span><div><b>Maquete</b><small>O empreendimento inteiro, para girar e aproximar</small></div></li>
+        <li><span>02</span><div><b>Unidades</b><small>Planta, sol e disponibilidade de cada uma</small></div></li>
+        <li class="now"><span>03</span><div><b>Passeio</b><small>Por dentro do apartamento, de porta em porta</small></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. A SOLUÇÃO — o elixir ================= -->
+<section class="sec" id="solucao">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">A solução</span>
+      <h2>O empreendimento inteiro num link.</h2>
+      <p class="lead">O que a maquete, o decorado e o book mostram separados fica num só lugar, aberto a qualquer hora.</p>
+    </div>
+
+    <div class="bento">
+      <!-- A: andares -->
+      <article class="card spot b-a rv">
+        <div class="viz viz-floors" id="vizFloors">
+          <div class="floor-pick" role="group" aria-label="Demonstração: escolha um andar">
+            <span class="fp-label">Escolha o andar</span>
+            <div class="fp-grid"></div>
+          </div>
+          <div class="tower" aria-hidden="true"><div class="tower-top"></div><div class="tower-body"></div><div class="tower-base"></div></div>
+          <div class="unit-pop" aria-live="polite"><b>12º andar</b><small>8 unidades · 5 disponíveis</small></div>
+        </div>
+        <div class="txt">
+          <h3>Andar por andar</h3>
+          <p>Toque no pavimento, os de cima saem da frente e aparecem as unidades.</p>
+        </div>
+      </article>
+
+      <!-- B: sol -->
+      <article class="card spot b-b rv" style="--d:.08s">
+        <div class="viz viz-sun" id="vizSun" data-side="am">
+          <svg class="sun-arc" viewBox="0 0 300 150" aria-hidden="true"><path d="M20 140 A130 130 0 0 1 280 140" fill="none" stroke="rgba(255,255,255,.16)" stroke-dasharray="4 6"/></svg>
+          <div class="sun" aria-hidden="true"></div>
+          <div class="bldg" aria-hidden="true"><i></i><i></i></div>
+          <div class="sun-toggle" role="group" aria-label="Demonstração: posição do sol">
+            <button type="button" data-side="am" class="on">☀ Nascente</button>
+            <button type="button" data-side="pm">☀ Poente</button>
+          </div>
+        </div>
+        <div class="txt">
+          <h3>De onde vem o sol</h3>
+          <p>Manhã ou tarde: a resposta está na própria maquete.</p>
+        </div>
+      </article>
+
+      <!-- C: espelho -->
+      <article class="card spot b-c rv">
+        <div class="viz viz-mirror" id="vizMirror">
+          <div class="mirror-head">
+            <span><b id="mirrorCount">111</b> disponíveis</span>
+            <span class="legend"><i class="l-av"></i>livre <i class="l-rs"></i>reserva <i class="l-sd"></i>vendida</span>
+          </div>
+          <div class="mirror-grid" aria-hidden="true"></div>
+        </div>
+        <div class="txt">
+          <h3>Espelho de vendas</h3>
+          <p>O que está livre, reservado ou vendido, em cores.</p>
+        </div>
+      </article>
+
+      <!-- D: explodir -->
+      <article class="card spot b-d rv" style="--d:.08s">
+        <div class="viz viz-explode" id="vizExplode">
+          <div class="slabs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <button type="button" class="explode-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Explodir</span></button>
+        </div>
+        <div class="txt">
+          <h3>Modo Explodir</h3>
+          <p>Os pavimentos se afastam e mostram o prédio por dentro.</p>
+        </div>
+      </article>
+
+      <!-- E: lazer -->
+      <article class="card spot b-e rv">
+        <div class="viz viz-leisure" aria-hidden="true">
+          <div class="map">
+            <span class="pool"></span><span class="court"></span><span class="garden"></span><span class="hall"></span>
+            <b class="pin" style="--x:22%;--y:58%">1</b>
+            <b class="pin" style="--x:62%;--y:30%">2</b>
+            <b class="pin" style="--x:78%;--y:70%">3</b>
+            <b class="pin" style="--x:42%;--y:24%">4</b>
+            <div class="tip">Piscina adulto e infantil</div>
+          </div>
+        </div>
+        <div class="txt">
+          <h3>Lazer clicável</h3>
+          <p>Piscina, salão e playground com um ponto para cada um.</p>
+        </div>
+      </article>
+
+      <!-- F: leads -->
+      <article class="card spot b-f rv" style="--d:.08s">
+        <div class="viz viz-lead" aria-hidden="true">
+          <div class="lead-card">
+            <b>Falar com um consultor</b>
+            <span class="field"><small>Nome</small><em class="typing">Mariana Costa</em></span>
+            <span class="field"><small>Unidade de interesse</small><em>Apto 1204 ♥</em></span>
+            <span class="lead-btn">Enviar</span>
+          </div>
+          <div class="toast"><span class="dot hot"></span><div><b>Novo lead</b><small>Mariana · Apto 1204 · agora</small></div></div>
+        </div>
+        <div class="txt">
+          <h3>Contato na hora</h3>
+          <p>O pedido já vai com a unidade escolhida.</p>
+        </div>
+      </article>
+
+      <!-- G: identidade -->
+      <article class="card spot b-g rv" style="--d:.16s">
+        <div class="viz viz-brand" aria-hidden="true">
+          <div class="swatch s-duasluas"><span>Condomínio</span><b>DUAS LUAS</b></div>
+          <div class="swatch s-prumo"><b>PRUMO</b><span>EDIFÍCIO</span></div>
+          <div class="swatch s-remanso"><b>vila remanso</b><span>clube náutico</span></div>
+        </div>
+        <div class="txt">
+          <h3>Com a marca da obra</h3>
+          <p>Cores, letras e logotipo do seu lançamento.</p>
+        </div>
+      </article>
+
+      <!-- H: lotes -->
+      <article class="card spot b-h rv">
+        <div class="viz viz-lots" id="vizLots">
+          <div class="lot-chips" role="group" aria-label="Demonstração: filtrar tipos de lote">
+            <button type="button" class="on" data-f="esq">Esquina</button>
+            <button type="button" data-f="verde">Divisa com o verde</button>
+            <button type="button" data-f="praca">Frente para praça</button>
+          </div>
+          <div class="lot-grid" aria-hidden="true"></div>
+        </div>
+        <div class="txt">
+          <h3>Loteamentos</h3>
+          <p>Quadras, medidas e posição de cada lote, com filtros.</p>
+        </div>
+      </article>
+
+      <!-- I: sem app -->
+      <article class="card spot b-i rv" style="--d:.08s">
+        <div class="viz viz-devices" aria-hidden="true">
+          <div class="dv laptop"><img src="assets/remanso.jpg" alt="" loading="lazy"></div>
+          <div class="dv tablet"><img src="assets/prumo.jpg" alt="" loading="lazy"></div>
+          <div class="dv phone"><img src="assets/duasluas.jpg" alt="" loading="lazy"></div>
+          <div class="share">
+            <span>WhatsApp</span><span>Instagram</span><span>Anúncios</span><span>Site</span><span>QR code</span>
+          </div>
+        </div>
+        <div class="txt">
+          <h3>É só um link</h3>
+          <p>WhatsApp, redes sociais, anúncios, site ou QR code no estande.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. DEMONSTRAÇÃO AO VIVO — a prova ================= -->
+<section class="sec sec-demo" id="demo">
+  <div class="demo-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Demonstrações</span>
+      <h2>Em vez de prometer, <span class="grad">deixamos você mexer.</span></h2>
+      <p class="lead">Quatro projetos fictícios prontos para explorar: um condomínio, uma torre, um loteamento e um apartamento com passeio por dentro.</p>
+    </div>
+
+    <div class="tabs rv" role="tablist" aria-label="Escolha uma demonstração" id="demoTabs">
+      <span class="tab-ind" aria-hidden="true"></span>
+      <button role="tab" aria-selected="true" data-demo="duasluas">Condomínio Duas Luas<small>Edifício</small></button>
+      <button role="tab" aria-selected="false" data-demo="prumo">Edifício Prumo<small>Torre</small></button>
+      <button role="tab" aria-selected="false" data-demo="remanso">Vila Remanso<small>Loteamento</small></button>
+      <button role="tab" aria-selected="false" data-demo="solsticio">Solstício<small>Passeio em 3D</small></button>
+    </div>
+
+    <div class="demo rv" id="demoBox">
+      <div class="demo-frame">
+        <div class="device-bar">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="url" id="demoUrl">seusite.com.br/duasluas</span>
+          <button class="fs-btn" id="demoFs" type="button" aria-label="Abrir em tela cheia"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></button>
+        </div>
+        <div class="demo-screen" id="demoScreen">
+          <img id="demoPoster" src="assets/duasluas.jpg" alt="Prévia do tour 3D selecionado" loading="lazy" width="1600" height="1000">
+          <button class="demo-start" id="demoStart" type="button">
+            <span class="play-dot big"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>
+            <span><b>Iniciar tour interativo</b><small>Abre a maquete 3D em tela cheia</small></span>
+          </button>
+        </div>
+      </div>
+
+      <aside class="demo-side" id="demoSide" aria-live="polite">
+        <span class="tag" id="demoType">Edifício residencial · 2 blocos · 17 andares</span>
+        <h3 id="demoName">Condomínio Duas Luas</h3>
+        <p class="loc" id="demoLoc">Bairro do Sereno · Belo Horizonte (fictício)</p>
+        <p class="try-title">O que testar neste tour</p>
+        <ol class="try" id="demoTry"></ol>
+        <div class="demo-actions">
+          <button class="btn btn-primary" type="button" id="demoOpen">Abrir em tela cheia
+            <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </button>
+        </div>
+        <p class="fine">Demonstrações próprias da Rubra, com projetos fictícios. Nomes, condições comerciais e disponibilidades são ilustrativos.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ANIMAÇÃO: da planta ao prédio ================= -->
+<section class="rise" id="montagem" aria-labelledby="riseTitle">
+  <div class="rise-stick">
+    <div class="wrap rise-in">
+      <div class="rise-copy">
+        <span class="eyebrow">Da planta ao prédio</span>
+        <h2 id="riseTitle">Role a página e veja a obra <span class="grad">subir.</span></h2>
+        <p class="rise-count"><b id="riseNum">00</b><span>de 12 andares</span></p>
+        <p class="lead" id="riseCap">Primeiro o terreno e a planta.</p>
+      </div>
+      <svg class="rise-svg" id="riseSvg" viewBox="0 0 520 640" role="img" aria-label="Prédio sendo montado andar por andar"></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7. A JORNADA — a transformação ================= -->
+<section class="sec" id="jornada">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Como o tour ajuda</span>
+      <h2>Do primeiro anúncio à assinatura, <span class="muted">sempre o mesmo link.</span></h2>
+    </div>
+
+    <div class="journey">
+      <div class="journey-sticky" aria-hidden="true">
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <div class="ph-screen" data-step="1">
+            <div class="ig-head"><span class="av"></span><div><b>edificioprumo</b><small>Patrocinado</small></div></div>
+            <div class="ig-img"><img src="assets/prumo.jpg" alt="" loading="lazy"></div>
+            <div class="ig-cta">Explorar em 3D <span>→</span></div>
+            <p class="ig-cap"><b>edificioprumo</b> Veja a torre por dentro antes de visitar. Toque e escolha um andar.</p>
+          </div>
+          <div class="ph-screen" data-step="2">
+            <div class="ph-full"><img src="assets/duasluas.jpg" alt="" loading="lazy"></div>
+            <div class="finger"></div>
+            <div class="ph-chip">Girar · Aproximar · Tocar</div>
+          </div>
+          <div class="ph-screen" data-step="3">
+            <div class="ph-full dim"><img src="assets/duasluas.jpg" alt="" loading="lazy"></div>
+            <div class="unit-card">
+              <div class="uc-top"><b>Apto 1204</b><span class="fav">♥</span></div>
+              <small>2 quartos com suíte e varanda</small>
+              <div class="uc-row"><span>Sol</span><b>Nascente</b></div>
+              <div class="uc-row"><span>Andar</span><b>12º · vista livre</b></div>
+              <div class="uc-row"><span>Status</span><b class="ok">Disponível</b></div>
+            </div>
+          </div>
+          <div class="ph-screen" data-step="4">
+            <div class="ph-full dim"><img src="assets/duasluas.jpg" alt="" loading="lazy"></div>
+            <div class="unit-card form">
+              <b>Falar com um consultor</b>
+              <span class="in">Mariana Costa</span>
+              <span class="in">(31) 9 •••• ••••</span>
+              <span class="in">Interesse: Apto 1204 ♥</span>
+              <span class="go">Chamar no WhatsApp</span>
+            </div>
+          </div>
+          <div class="ph-screen" data-step="5">
+            <div class="done">
+              <span class="done-ico">✓</span>
+              <b>Proposta enviada</b>
+              <small>Apto 1204 · Mariana Costa</small>
+              <div class="done-row"><span>Visita ao stand</span><b>Sáb · 10h</b></div>
+              <div class="done-row"><span>Tempo até a proposta</span><b>2 dias</b></div>
+            </div>
+          </div>
+        </div>
+        <div class="journey-progress"><i id="journeyBar"></i></div>
+      </div>
+
+      <ol class="journey-steps">
+        <li class="jstep" data-step="1">
+          <span class="jn">01 · Atração</span>
+          <h3>Chamar atenção.</h3>
+          <p>“Veja o prédio em 3D” é um convite que dá vontade de tocar.</p>
+        </li>
+        <li class="jstep" data-step="2">
+          <span class="jn">02 · Exploração</span>
+          <h3>Explorar.</h3>
+          <p>A pessoa gira, aproxima e compara no tempo dela.</p>
+        </li>
+        <li class="jstep" data-step="3">
+          <span class="jn">03 · Desejo</span>
+          <h3>Escolher.</h3>
+          <p>Ela marca as unidades de que gostou e vê o que ainda está livre.</p>
+        </li>
+        <li class="jstep" data-step="4">
+          <span class="jn">04 · Conversão</span>
+          <h3>Chamar.</h3>
+          <p>O contato chega dizendo qual apartamento interessa.</p>
+        </li>
+        <li class="jstep" data-step="5">
+          <span class="jn">05 · Fechamento</span>
+          <h3>Fechar.</h3>
+          <p>No estande ou por vídeo, o corretor abre a maquete e tira as dúvidas mostrando.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ANIMAÇÃO: faixa guiada pela rolagem ================= -->
+<div class="bigband" aria-hidden="true">
+  <p data-dir="-1">Escolha · Explore · Compare · Reserve · Escolha · Explore</p>
+  <p data-dir="1">Andar · Sol · Planta · Vista · Lazer · Andar · Sol · Planta</p>
+</div>
+
+<!-- ================= 8. PARA QUEM ================= -->
+<section class="sec" id="perfis">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Para quem é</span>
+      <h2>Para quem vende antes de a obra ficar pronta.</h2>
+    </div>
+
+    <div class="tabs tabs-sm rv" role="tablist" aria-label="Escolha seu perfil" id="roleTabs">
+      <span class="tab-ind" aria-hidden="true"></span>
+      <button role="tab" aria-selected="true" data-role="corretor">Corretor</button>
+      <button role="tab" aria-selected="false" data-role="imob">Imobiliária</button>
+      <button role="tab" aria-selected="false" data-role="incorp">Incorporadora</button>
+    </div>
+
+    <div class="roles rv">
+      <div class="role on" data-role="corretor">
+        <div class="role-copy">
+          <h3>Seu atendimento com o prédio na mão.</h3>
+          <ul class="checks">
+            <li>Mostre o empreendimento pelo celular, onde o cliente estiver.</li>
+            <li>Ofereça algo a mais que a mesma tabela dos outros.</li>
+            <li>Responda sobre sol, vista e andar apontando na tela.</li>
+            <li>Leve à visita quem já escolheu o que quer ver.</li>
+          </ul>
+          <a href="#orcamento" class="btn btn-primary" data-role-cta="Corretor(a)">Quero vender em 3D <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="role-quote card"><p>“Mostrar bem é metade da conversa.”</p><small>Com a maquete aberta, o assunto é o imóvel.</small></div>
+      </div>
+      <div class="role" data-role="imob">
+        <div class="role-copy">
+          <h3>Um diferencial para levar à captação.</h3>
+          <ul class="checks">
+            <li>Apresente à incorporadora um plano de divulgação com 3D.</li>
+            <li>Dê a todo o time a mesma apresentação.</li>
+            <li>Receba contatos com a unidade já indicada.</li>
+            <li>Associe sua marca a um jeito novo de apresentar.</li>
+          </ul>
+          <a href="#orcamento" class="btn btn-primary" data-role-cta="Imobiliária">Quero para minha imobiliária <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="role-quote card"><p>“Quem chega com a maquete pronta começa na frente.”</p><small>Abra na reunião e mostre, em vez de descrever.</small></div>
+      </div>
+      <div class="role" data-role="incorp">
+        <div class="role-copy">
+          <h3>Comece a mostrar antes de o estande abrir.</h3>
+          <ul class="checks">
+            <li>Divulgue enquanto o decorado ainda está em obra.</li>
+            <li>Alcance compradores e investidores de outras cidades.</li>
+            <li>Deixe a disponibilidade visível para o comprador.</li>
+            <li>Reaproveite o material no lançamento e depois dele.</li>
+          </ul>
+          <a href="#orcamento" class="btn btn-primary" data-role-cta="Incorporadora / Construtora">Quero no meu lançamento <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="role-quote card"><p>“Um estande que cabe no bolso.”</p><small>O mesmo link atende o curioso, o investidor e a equipe.</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 9. RESULTADOS + PROVA SOCIAL ================= -->
+<section class="sec" id="resultados">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Na prática</span>
+      <h2>O que muda <span class="muted">na prática.</span></h2>
+    </div>
+
+    <div class="stats">
+      <div class="stat card spot rv">
+        <b class="stat-num"><span data-count="4">0</span></b>
+        <p>demonstrações para testar agora, nesta página.</p>
+      </div>
+      <div class="stat card spot rv" style="--d:.08s">
+        <b class="stat-num"><span data-count="0">0</span></b>
+        <p>aplicativos para o cliente instalar.</p>
+      </div>
+      <div class="stat card spot rv" style="--d:.16s">
+        <b class="stat-num"><span data-count="1">0</span></b>
+        <p>link para mensagens, redes, anúncios e estande.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 10. COMPARATIVO ================= -->
+<section class="sec" id="comparativo">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="eyebrow">Lado a lado</span>
+      <h2>Papel, maquete física ou 3D?</h2>
+    </div>
+    <div class="table-wrap rv">
+      <table class="cmp-table">
+        <thead>
+          <tr><th scope="col"><span class="sr">Critério</span></th><th scope="col">PDF e planta</th><th scope="col">Maquete física e decorado</th><th scope="col" class="hl"><img src="assets/logo.svg" alt="" width="16" height="16"> Tour 3D Rubra</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Abre a qualquer hora</th><td><i class="y"></i></td><td><i class="n"></i></td><td class="hl"><i class="y"></i></td></tr>
+          <tr><th scope="row">Dá noção de altura e tamanho</th><td><i class="n"></i></td><td><i class="y"></i></td><td class="hl"><i class="y"></i></td></tr>
+          <tr><th scope="row">Mostra o sol de cada unidade</th><td><i class="p"></i></td><td><i class="p"></i></td><td class="hl"><i class="y"></i></td></tr>
+          <tr><th scope="row">Informa o que está disponível</th><td><i class="n"></i></td><td><i class="p"></i></td><td class="hl"><i class="y"></i></td></tr>
+          <tr><th scope="row">Recolhe o contato</th><td><i class="n"></i></td><td><i class="n"></i></td><td class="hl"><i class="y"></i></td></tr>
+          <tr><th scope="row">Indica a unidade preferida</th><td><i class="n"></i></td><td><i class="n"></i></td><td class="hl"><i class="y"></i></td></tr>
+          <tr><th scope="row">Muda sem reimprimir</th><td><i class="n"></i></td><td><i class="n"></i></td><td class="hl"><i class="y"></i></td></tr>
+          <tr><th scope="row">Chega a quem mora longe</th><td><i class="p"></i></td><td><i class="n"></i></td><td class="hl"><i class="y"></i></td></tr>
+          <tr><th scope="row">Dá vontade de compartilhar</th><td><i class="n"></i></td><td><i class="p"></i></td><td class="hl"><i class="y"></i></td></tr>
+        </tbody>
+      </table>
+      <p class="fine"><i class="y"></i> atende &nbsp; <i class="p"></i> parcialmente &nbsp; <i class="n"></i> não atende</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 11. O PLANO ================= -->
+<section class="sec" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Quatro etapas até <span class="grad">o link pronto.</span></h2>
+      <p class="lead">Você acompanha e aprova antes de publicar.</p>
+    </div>
+    <ol class="plan" id="plan">
+      <li class="rv"><span class="pn">1</span><h3>Conversa</h3><p>Cinco perguntas rápidas e um papo no WhatsApp.</p></li>
+      <li class="rv" style="--d:.08s"><span class="pn">2</span><h3>Material</h3><p>Você envia plantas, implantação e referências.</p></li>
+      <li class="rv" style="--d:.16s"><span class="pn">3</span><h3>Montagem</h3><p>Criamos o 3D com a identidade da obra e você revisa.</p></li>
+      <li class="rv" style="--d:.24s"><span class="pn">4</span><h3>Entrega</h3><p>O link vai para o ar, com orientação para o time.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= 12. A OFERTA ================= -->
+<section class="sec" id="oferta">
+  <div class="wrap">
+    <div class="offer rv">
+      <div class="offer-glow" aria-hidden="true"></div>
+      <div class="offer-head">
+        <span class="eyebrow">O que pode entrar</span>
+        <h2>Escolha o que o seu projeto precisa.</h2>
+      </div>
+      <ul class="offer-list">
+        <li>Maquete navegável</li>
+        <li>Escolha por andar ou por lote</li>
+        <li>Planta, metragem e sol por unidade</li>
+        <li>Filtros e disponibilidade</li>
+        <li>Modo Explodir</li>
+        <li>Pontos de lazer</li>
+        <li>Favoritos e contato direto</li>
+        <li>Passeio automático</li>
+        <li>Identidade da obra</li>
+        <li>Funciona em celular, tablet e computador</li>
+        <li>Link próprio</li>
+        <li>Explicação para a equipe</li>
+      </ul>
+      <div class="offer-foot">
+        <p>O pacote é definido no orçamento, conforme o tamanho e a fase da obra.</p>
+        <a href="#orcamento" class="btn btn-primary btn-lg magnetic" data-track="offer_cta">Montar meu orçamento <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 13. FAQ — objeções ================= -->
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div class="faq-side rv">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas que sempre aparecem.</h2>
+      <p class="lead">Não achou sua dúvida aqui? Fale direto com a gente.</p>
+      <a class="btn btn-ghost" href="https://api.whatsapp.com/send?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Tour%203D%20para%20empreendimentos." target="_blank" rel="noopener" data-track="faq_whatsapp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.2 24l6.3-1.6a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4z"/></svg>
+        Tirar dúvida no WhatsApp
+      </a>
+    </div>
+    <div class="faq-list rv" style="--d:.1s">
+      <details open>
+        <summary>Precisa instalar algo?</summary>
+        <div class="ans"><p>Não. É um link que abre no navegador.</p></div>
+      </details>
+      <details>
+        <summary>Roda no celular?</summary>
+        <div class="ans"><p>Sim, com gestos de girar, aproximar e tocar. Teste nas demonstrações.</p></div>
+      </details>
+      <details>
+        <summary>Ainda não tenho imagens 3D da obra. E agora?</summary>
+        <div class="ans"><p>Em geral dá para começar pelas plantas. Avaliamos o material no orçamento.</p></div>
+      </details>
+      <details>
+        <summary>Serve para loteamento?</summary>
+        <div class="ans"><p>Serve. Veja a Vila Remanso, com filtros por tipo de lote.</p></div>
+      </details>
+      <details>
+        <summary>Dá para atualizar o que foi vendido?</summary>
+        <div class="ans"><p>Sim. Combinamos como e com que frequência.</p></div>
+      </details>
+      <details>
+        <summary>Onde posso divulgar?</summary>
+        <div class="ans"><p>Onde couber um link: mensagens, redes, anúncios, site e QR code.</p></div>
+      </details>
+      <details>
+        <summary>Para onde vão os contatos?</summary>
+        <div class="ans"><p>Para o canal que o seu time preferir. Preço e negociação continuam com vocês.</p></div>
+      </details>
+      <details>
+        <summary>Quanto custa e quanto demora?</summary>
+        <div class="ans"><p>Varia com o tamanho da obra e o material disponível. O orçamento já traz o prazo.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 14. ORÇAMENTO — o retorno com o elixir ================= -->
+<section class="sec sec-final" id="orcamento">
+  <div class="final-glow" aria-hidden="true"></div>
+  <div class="wrap final">
+    <div class="final-copy rv">
+      <span class="eyebrow">Orçamento</span>
+      <h2>Seu próximo lançamento, <span class="grad">visto antes de existir.</span></h2>
+      <p class="lead">Responda cinco perguntas. A mensagem sai pronta no WhatsApp.</p>
+      <ul class="final-steps">
+        <li><span>1</span>Leva cerca de um minuto</li>
+        <li><span>2</span>A conversa abre já preenchida</li>
+        <li><span>3</span>Você recebe escopo e prazo</li>
+      </ul>
+      <p class="assure"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>Sem compromisso. Seus dados são usados apenas para preparar o orçamento.</p>
+    </div>
+
+    <form class="quiz card rv" id="quiz" style="--d:.1s" novalidate>
+      <div class="quiz-top">
+        <span class="quiz-step" id="quizStep">Pergunta 1 de 5</span>
+        <div class="quiz-bar"><i id="quizBar"></i></div>
+      </div>
+
+      <fieldset class="q on" data-q="perfil">
+        <legend>Você é…</legend>
+        <div class="opts">
+          <label><input type="radio" name="perfil" value="Corretor(a)"><span>Corretor(a)</span></label>
+          <label><input type="radio" name="perfil" value="Imobiliária"><span>Imobiliária</span></label>
+          <label><input type="radio" name="perfil" value="Incorporadora / Construtora"><span>Incorporadora / Construtora</span></label>
+          <label><input type="radio" name="perfil" value="Loteadora"><span>Loteadora</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-q="tipo">
+        <legend>Qual é o tipo do empreendimento?</legend>
+        <div class="opts">
+          <label><input type="radio" name="tipo" value="Edifício residencial"><span>Edifício residencial</span></label>
+          <label><input type="radio" name="tipo" value="Condomínio de casas"><span>Condomínio de casas</span></label>
+          <label><input type="radio" name="tipo" value="Loteamento"><span>Loteamento</span></label>
+          <label><input type="radio" name="tipo" value="Comercial / outro"><span>Comercial / outro</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-q="porte">
+        <legend>Quantas unidades ou lotes, aproximadamente?</legend>
+        <div class="opts">
+          <label><input type="radio" name="porte" value="Até 50"><span>Até 50</span></label>
+          <label><input type="radio" name="porte" value="De 50 a 150"><span>De 50 a 150</span></label>
+          <label><input type="radio" name="porte" value="De 150 a 400"><span>De 150 a 400</span></label>
+          <label><input type="radio" name="porte" value="Mais de 400"><span>Mais de 400</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-q="quando">
+        <legend>Em que momento está o lançamento?</legend>
+        <div class="opts">
+          <label><input type="radio" name="quando" value="Já está em vendas"><span>Já está em vendas</span></label>
+          <label><input type="radio" name="quando" value="Lança em até 3 meses"><span>Lança em até 3 meses</span></label>
+          <label><input type="radio" name="quando" value="Lança em 3 a 6 meses"><span>Lança em 3 a 6 meses</span></label>
+          <label><input type="radio" name="quando" value="Ainda em estudo"><span>Ainda em estudo</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="q" data-q="contato">
+        <legend>Para quem vamos preparar a proposta?</legend>
+        <div class="fields">
+          <label class="fld"><span>Seu nome</span><input type="text" name="nome" autocomplete="name" required placeholder="Como podemos te chamar?"></label>
+          <label class="fld"><span>Empresa <em>(opcional)</em></span><input type="text" name="empresa" autocomplete="organization" placeholder="Imobiliária, incorporadora…"></label>
+          <label class="fld"><span>Cidade do empreendimento</span><input type="text" name="cidade" autocomplete="address-level2" required placeholder="Ex.: Belo Horizonte/MG"></label>
+        </div>
+        <p class="err" id="quizErr" role="alert"></p>
+      </fieldset>
+
+      <div class="quiz-nav">
+        <button type="button" class="btn btn-ghost btn-sm" id="quizBack" disabled>Voltar</button>
+        <button type="submit" class="btn btn-primary" id="quizNext">Continuar <svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <p class="fine" style="margin-top:12px;text-align:center">Seus dados vão só para o atendimento da Rubra.</p>
+      <div class="quiz-done" id="quizDone" hidden>
+        <span class="done-ico">✓</span>
+        <b>Tudo pronto!</b>
+        <p>Abrimos o WhatsApp com a sua mensagem. Se não abriu, <a href="#" id="quizLink" target="_blank" rel="noopener">toque aqui para enviar</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a href="#topo" class="brand"><img src="assets/logo.svg" alt="" width="26" height="26"><span>Rubra</span></a>
+      <p>Maquetes 3D para imóveis na planta.</p>
+    </div>
+    <nav class="foot-links" aria-label="Rodapé">
+      <a href="#topo">Site Rubra</a>
+
+
+      <a href="https://api.whatsapp.com/send" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+  <div class="wrap foot-base"><span>© <span id="year">2026</span> Rubra. Todos os direitos reservados.</span><a href="#topo">Voltar ao topo ↑</a></div>
+  <div class="foot-word" aria-hidden="true">Rubra</div>
+</footer>
+
+<!-- CTA fixo no mobile -->
+<div class="sticky-cta" id="stickyCta">
+  <a href="#demo" class="btn btn-ghost btn-sm">Ver demo</a>
+  <a href="#orcamento" class="btn btn-primary btn-sm" data-track="sticky_cta">Solicitar orçamento</a>
+</div>
+
+<!-- Visualizador em tela cheia -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewerTitle" hidden>
+  <div class="viewer-bar">
+    <img src="assets/logo.svg" alt="" width="20" height="20">
+    <b id="viewerTitle">Tour 3D</b>
+    <a id="viewerNew" href="#" target="_blank" rel="noopener" class="viewer-ext">Abrir em nova aba ↗</a>
+    <a href="#orcamento" class="btn btn-primary btn-sm viewer-cta" data-close-viewer>Quero um desses</a>
+    <button type="button" class="viewer-close" id="viewerClose" aria-label="Fechar tour"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="viewer-body" id="viewerBody"></div>
+</div>
+
+<script src="assets/app.js" defer></script>
+<script src="assets/fx.js" defer></script>
+</body>
+</html>
